@@ -22,7 +22,7 @@ const About: React.FC<AboutProps> = ({ data }) => {
 
     if (!data) return null;
 
-    const { name, image, bio, bio_p, address, email, resumedownload, principles } = data;
+    const { name, image, bio, bio_p, address, principles } = data;
     const profilepic = `/assets/img/${image}`;
     const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
 
@@ -62,10 +62,6 @@ const About: React.FC<AboutProps> = ({ data }) => {
                                     <Icon name="map-pin" />
                                     {city}, {state}
                                 </span>
-                                <span className="chip">
-                                    <Icon name="mail" />
-                                    {email}
-                                </span>
                             </div>
 
                             {principles && (
@@ -80,12 +76,9 @@ const About: React.FC<AboutProps> = ({ data }) => {
                             )}
 
                             <div className="about-actions">
-                                <a ref={magneticRef} className="btn btn-primary" href={resumedownload} download>
-                                    <Icon name="download" />
-                                    Download Résumé
-                                </a>
                                 <a
-                                    className="btn btn-ghost"
+                                    ref={magneticRef}
+                                    className="btn btn-primary"
                                     href="#contact"
                                     onClick={(e) => smoothScroll(e, 'contact')}
                                 >

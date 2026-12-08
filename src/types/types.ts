@@ -40,6 +40,7 @@ export interface Work {
     years: string;
     description: string;
     story?: string;
+    compact?: boolean;
     groups?: { title: string; bullets: string[] }[];
     bullets_site_hidden?: boolean;
     bullets?: string[];

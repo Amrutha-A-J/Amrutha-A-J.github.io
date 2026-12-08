@@ -15,7 +15,7 @@ export default function Blog({ data }: { data: BlogData }) {
                     <a className="blog-all" href="https://pixelmoose.ca/blog/" target="_blank" rel="noopener noreferrer">All posts on Pixelmoose <Icon name="arrow-right" /></a>
                 </div>
                 <div className="blog-grid">
-                    {data.posts.map((post) => (
+                    {data.posts.slice(0, 3).map((post) => (
                         <article className="blog-post" key={post.url}>
                             <a href={post.url} target="_blank" rel="noopener noreferrer" className="blog-post-link">
                                 <img src={post.image} alt="" width={800} height={500} loading="lazy" decoding="async" />

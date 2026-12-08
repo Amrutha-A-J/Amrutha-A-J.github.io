@@ -82,7 +82,7 @@ const Resume: React.FC<ResumeProps> = ({ data }) => {
                         Work Experience
                     </h3>
                     <RevealGroup className="timeline">
-                        {work.map((job) => (
+                        {work.filter((job) => !job.compact).map((job) => (
                             <div key={job.company} className="timeline-item">
                                 <span className="timeline-dot" />
                                 <div className="timeline-content glass-card">
@@ -118,6 +118,18 @@ const Resume: React.FC<ResumeProps> = ({ data }) => {
                             </div>
                         ))}
                     </RevealGroup>
+                    <h4 className="earlier-title">Earlier and shorter roles</h4>
+                    <ul className="earlier-roles">
+                        {work
+                            .filter((job) => job.compact)
+                            .map((job) => (
+                                <li key={`${job.company}-${job.title}`}>
+                                    <span className="earlier-role">{job.title}</span>
+                                    <span className="earlier-org">{job.company}</span>
+                                    <span className="earlier-date">{job.years}</span>
+                                </li>
+                            ))}
+                    </ul>
                 </div>
 
                 <div className="resume-block">
