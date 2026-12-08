@@ -31,6 +31,11 @@ const interests = [
         text: 'A well planned week of food is a small system I enjoy tuning, from the grocery list to the last container.',
     },
     {
+        label: 'Lately',
+        title: 'Working out',
+        text: 'Getting stronger is a hobby I am enjoying right now, and it is a good way to step away from the screen.',
+    },
+    {
         label: 'For fun',
         title: 'JavaScript & CSS experiments',
         text: 'I build small experiments just to see what the browser can do, and polishing user interfaces never gets old.',
