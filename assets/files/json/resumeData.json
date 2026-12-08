@@ -69,7 +69,8 @@
           "Cloudflare Workers",
           "D1",
           "R2"
-        ]
+        ],
+        "story": "Pixelmoose is my independent practice. I take small organizations and nonprofits from a rough idea to a working website or app, then stay on to look after it."
       },
       {
         "company": "Moose Jaw & District Food Bank",
@@ -95,7 +96,8 @@
           "Vite",
           "Capacitor",
           "Programmable IVR (Twilio)"
-        ]
+        ],
+        "story": "The food bank ran on paper and spreadsheets. I compared the tools on the market, then started building a better way in my own time. It grew into my job, and now I run it full time: one system that clients, volunteers, and staff all use, designed around the people it serves."
       },
       {
         "company": "Moose Jaw & District Food Bank",
@@ -104,7 +106,9 @@
         "description": "Began at the food bank supporting technical and administrative work before moving into the coordinator role.",
         "bullets": [
           "Began at the food bank supporting technical and administrative work before moving into the coordinator role."
-        ]
+        ],
+        "story": "Where it started. I joined to support technical and administrative work, and the tech side quickly grew into a role of its own.",
+        "bullets_site_hidden": true
       },
       {
         "company": "PetValu Moose Jaw",
@@ -114,7 +118,9 @@
         "bullets": [
           "Provided personalized product recommendations based on pets' individual needs.",
           "Built strong customer relationships through friendly communication and exceptional service."
-        ]
+        ],
+        "story": "I helped pet owners find the right products for their animals and got to know our regulars by name.",
+        "bullets_site_hidden": true
       },
       {
         "company": "QBurst Technologies",
@@ -122,11 +128,12 @@
         "years": "March 2018 - July 2023",
         "description": "Designed and delivered enterprise-scale web applications across the full technology stack using React, Java, Python, Node.js, and PostgreSQL. Collaborated with cross-functional teams to build reliable, high-performance software for global clients.",
         "bullets": [
-          "Built responsive, accessible web applications using React and modern JavaScript.",
-          "Developed scalable backend services using Java, Python, and Node.js.",
-          "Optimized large-scale databases through indexing, query tuning, partitioning, and caching strategies.",
-          "Worked closely with designers, QA engineers, and product teams to deliver reliable production software."
-        ]
+          "Designed and built an in-domain payment component for a global retail client, removing a redirect to a separate payment subdomain and the overhead that came with it.",
+          "Helped move an AngularJS storefront onto a React platform that serves several countries and languages from one codebase.",
+          "Kept very large databases fast with indexing, query tuning, partitioning, and caching, and ran scheduled batch jobs with Slack alerts when one failed.",
+          "Reviewed code, onboarded junior developers, wrote automated tests, and supported production releases."
+        ],
+        "story": "Five years building large web applications for global clients. I grew from developer to senior developer, reviewing code, mentoring newer teammates, and keeping busy production systems fast and reliable."
       },
       {
         "company": "Cybrilla Technologies",
@@ -136,7 +143,9 @@
         "bullets": [
           "Converted UI wireframes into responsive, cross-browser web pages.",
           "Learned modern frontend development practices while contributing to production projects."
-        ]
+        ],
+        "story": "My first role: turning design wireframes into responsive, production-ready pages for a mutual fund recommendation tool.",
+        "bullets_site_hidden": true
       }
     ],
     "skills": [
@@ -350,7 +359,7 @@
         "description": "A multilingual website connecting visitors with food support, volunteering, donations, and local resources.",
         "storyUrl": "https://pixelmoose.ca/blog/rebuilding-mjfoodbank-org/",
         "linkLabel": "Visit project",
-        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
+        "credit": "Designed & built by me for the Moose Jaw & District Food Bank, first in my own time"
       },
       {
         "title": "Moose Jaw Food Bank Booking + Admin",
@@ -379,7 +388,7 @@
         "description": "A shared system for appointments, volunteer shifts, warehouse records, donations, staff timesheets, and reporting.",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-booking-app/",
         "linkLabel": "Visit project",
-        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
+        "credit": "Designed & built by me for the Moose Jaw & District Food Bank, first in my own time"
       },
       {
         "title": "Moose Jaw Food Bank Mobile App",
@@ -412,7 +421,7 @@
         "description": "Booking and visit history on Android and iOS, built from the same application with biometric sign-in.",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-mobile-apps/",
         "linkLabel": "Google Play",
-        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
+        "credit": "Designed & built by me for the Moose Jaw & District Food Bank, first in my own time"
       },
       {
         "title": "Food Bank Phone + Text Booking",
@@ -441,7 +450,7 @@
         "description": "Voice and text appointment booking connected to the same live schedule and eligibility rules as the web app.",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
         "linkLabel": "Read the story",
-        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
+        "credit": "Designed & built by me for the Moose Jaw & District Food Bank, first in my own time"
       }
     ]
   },
