@@ -78,7 +78,7 @@
           "TypeScript",
           "Cloudflare Workers",
           "PostgreSQL",
-          "Twilio",
+          "Programmable IVR (Twilio)",
           "Capacitor"
         ]
       },
@@ -102,7 +102,7 @@
           "PostgreSQL",
           "Vite",
           "Capacitor",
-          "Twilio"
+          "Programmable IVR (Twilio)"
         ]
       },
       {
@@ -189,7 +189,7 @@
         "category": "Cloud"
       },
       {
-        "name": "Twilio",
+        "name": "Programmable IVR & SMS (Twilio)",
         "level": "6",
         "category": "Tool"
       },
