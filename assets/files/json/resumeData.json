@@ -10,10 +10,8 @@
     "email": "amrutha.laxman93@gmail.com",
     "phone": "+1 639-538-1185",
     "address": {
-      "street": "Athabasca St E",
       "city": "Moose Jaw",
-      "state": "Saskatchewan",
-      "zip": "S6H0M7"
+      "state": "Saskatchewan"
     },
     "website": "https://amruthaaj.com",
     "resumedownload": "/assets/files/pdf/Amy_Laxman_Resume.pdf",
@@ -65,6 +63,26 @@
     ],
     "work": [
       {
+        "company": "Pixelmoose (solo software studio)",
+        "title": "Founder & Full-Stack Developer",
+        "years": "Ongoing",
+        "description": "Design, build, and support custom websites, web apps, and mobile apps for small businesses and nonprofits.",
+        "bullets": [
+          "Built and launched a Next.js, Cloudflare Workers, D1, and R2 platform for a cat rescue, with adoption and foster applications and a private admin.",
+          "Delivered the Moose Jaw Food Bank website, booking and admin app, Android and iOS apps, and phone and text booking system.",
+          "Handle design, development, deployment, hosting, and ongoing support for each client."
+        ],
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Cloudflare Workers",
+          "PostgreSQL",
+          "Twilio",
+          "Capacitor"
+        ]
+      },
+      {
         "company": "Moose Jaw & District Food Bank",
         "title": "Technical and Client Resource Coordinator",
         "years": "January 2025 - Present",
@@ -82,7 +100,9 @@
           "Express.js",
           "AWS Lightsail",
           "PostgreSQL",
-          "Vite"
+          "Vite",
+          "Capacitor",
+          "Twilio"
         ]
       },
       {
@@ -131,7 +151,7 @@
       },
       {
         "name": "React",
-        "level": "8",
+        "level": "9",
         "category": "Library"
       },
       {
@@ -140,14 +160,34 @@
         "category": "Database"
       },
       {
+        "name": "TypeScript",
+        "level": "8",
+        "category": "Language"
+      },
+      {
         "name": "AWS",
         "level": "7",
         "category": "Cloud"
       },
       {
-        "name": "TypeScript",
+        "name": "Next.js",
+        "level": "7",
+        "category": "Framework"
+      },
+      {
+        "name": "Cloudflare Workers",
         "level": "6",
-        "category": "Language"
+        "category": "Cloud"
+      },
+      {
+        "name": "Twilio",
+        "level": "6",
+        "category": "Tool"
+      },
+      {
+        "name": "Capacitor",
+        "level": "6",
+        "category": "Framework"
       },
       {
         "name": "Node.js / Express.js",
