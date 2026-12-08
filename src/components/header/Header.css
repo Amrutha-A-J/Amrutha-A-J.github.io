@@ -79,9 +79,10 @@ header::before {
     font-size: 26px;
     color: var(--text-primary) !important;
     letter-spacing: -0.01em;
+    white-space: nowrap;
 }
 
-@media (max-width: 640px) {
+@media (max-width: 900px) {
     .logo-last {
         display: none;
     }
