@@ -67,7 +67,7 @@ function Project({ project, number }: { project: PortfolioProject; number: numbe
                 <span className="project-number">{String(number).padStart(2, '0')}</span>
                 <p className="project-category">{project.category}</p>
                 <h3>{project.title}</h3>
-                {project.studio && <p className="project-credit">Designed &amp; built by me through Pixelmoose</p>}
+                {project.credit && <p className="project-credit">{project.credit}</p>}
                 {project.description && <p className="project-description">{project.description}</p>}
                 <ul className="project-technologies" aria-label="Technologies">
                     {project.technologies.split(',').map((technology) => <li key={technology}>{technology.trim()}</li>)}
@@ -89,7 +89,7 @@ export default function Portfolio({ data }: { data: PortfolioData }) {
                 <div className="section-head">
                     <span className="section-kicker">03 / Selected Work</span>
                     <h2 className="section-title" id="portfolio-title">Things I&rsquo;ve <span>built</span></h2>
-                    <p className="portfolio-intro">I run <a href="https://pixelmoose.ca/" target="_blank" rel="noopener noreferrer">Pixelmoose</a> as a solo software studio. These are the websites, applications, and tools I design, build, and support, alongside selected earlier work.</p>
+                    <p className="portfolio-intro">I take on independent web projects under the <a href="https://pixelmoose.ca/" target="_blank" rel="noopener noreferrer">Pixelmoose</a> name. These are websites, applications, and tools I&rsquo;ve designed, built, and supported, including my work at the Moose Jaw &amp; District Food Bank.</p>
                 </div>
                 <div className="portfolio-projects">
                     {data.projects.map((project, index) => <Project project={project} number={index + 1} key={project.title} />)}

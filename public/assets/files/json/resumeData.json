@@ -4,7 +4,7 @@
     "occupation": "Systems Analyst & Full-Stack Developer",
     "description": "I'm a full-stack software developer with {{EXPERIENCE}} years of experience building modern, scalable web applications. I enjoy creating clean, maintainable solutions that deliver great user experiences across the frontend, backend, and database layers.",
     "image": "profilepic.jpg",
-    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also run Pixelmoose, my solo software studio, where I design, build, and support custom websites and applications for small businesses and nonprofits.",
+    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also take on independent web projects under the name Pixelmoose, building custom websites and applications for small businesses and nonprofits.",
     "bio_p": "Outside of software development, I spend most of my time with my husband and our five rescue cats. I enjoy creating JavaScript and CSS experiments, crafting polished user interfaces, and volunteering with animal rescue organizations by fostering cats until they find their forever homes.",
     "contactmessage": "Whether you have a project, a career opportunity, or simply want to connect, I'd love to hear from you.",
     "email": "amrutha.laxman93@gmail.com",
@@ -53,23 +53,22 @@
     ],
     "work": [
       {
-        "company": "Pixelmoose (solo software studio)",
-        "title": "Founder & Full-Stack Developer",
+        "company": "Pixelmoose (independent practice)",
+        "title": "Independent Full-Stack Developer",
         "years": "September 2025 - Present",
-        "description": "Design, build, and support custom websites, web apps, and mobile apps for small businesses and nonprofits.",
+        "description": "Design, build, and support custom websites and web applications for small organizations and nonprofits.",
         "bullets": [
-          "Built and launched a Next.js, Cloudflare Workers, D1, and R2 platform for a cat rescue, with adoption and foster applications and a private admin.",
-          "Delivered the Moose Jaw Food Bank website, booking and admin app, Android and iOS apps, and phone and text booking system.",
-          "Handle design, development, deployment, hosting, and ongoing support for each client."
+          "Built and launched a Next.js, Cloudflare Workers, D1, and R2 platform for a cat rescue at no hosting cost, with adoption and foster applications and a private admin the rescue runs itself.",
+          "Handle design, development, deployment, and ongoing support for each project.",
+          "Write about the projects on the Pixelmoose blog."
         ],
         "technologies": [
           "Next.js",
           "React",
           "TypeScript",
           "Cloudflare Workers",
-          "PostgreSQL",
-          "Programmable IVR (Twilio)",
-          "Capacitor"
+          "D1",
+          "R2"
         ]
       },
       {
@@ -308,9 +307,9 @@
           }
         ],
         "description": "A searchable home for adoptable cats, with adoption and foster applications and a private admin for the rescue.",
-        "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/building-bnrescues/",
-        "linkLabel": "Visit project"
+        "linkLabel": "Visit project",
+        "credit": "Designed & built by me through Pixelmoose"
       },
       {
         "title": "Moose Jaw Food Bank Website",
@@ -349,9 +348,9 @@
           }
         ],
         "description": "A multilingual website connecting visitors with food support, volunteering, donations, and local resources.",
-        "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/rebuilding-mjfoodbank-org/",
-        "linkLabel": "Visit project"
+        "linkLabel": "Visit project",
+        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
       },
       {
         "title": "Moose Jaw Food Bank Booking + Admin",
@@ -378,9 +377,9 @@
           }
         ],
         "description": "A shared system for appointments, volunteer shifts, warehouse records, donations, staff timesheets, and reporting.",
-        "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-booking-app/",
-        "linkLabel": "Visit project"
+        "linkLabel": "Visit project",
+        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
       },
       {
         "title": "Moose Jaw Food Bank Mobile App",
@@ -411,9 +410,9 @@
           }
         ],
         "description": "Booking and visit history on Android and iOS, built from the same application with biometric sign-in.",
-        "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-mobile-apps/",
-        "linkLabel": "Google Play"
+        "linkLabel": "Google Play",
+        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
       },
       {
         "title": "Food Bank Phone + Text Booking",
@@ -440,9 +439,9 @@
           }
         ],
         "description": "Voice and text appointment booking connected to the same live schedule and eligibility rules as the web app.",
-        "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
-        "linkLabel": "Read the story"
+        "linkLabel": "Read the story",
+        "credit": "Designed & built by me as part of my role at the Moose Jaw & District Food Bank"
       }
     ]
   },

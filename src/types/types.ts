@@ -75,7 +75,7 @@ export interface PortfolioProject {
     image: string;
     technologies: string;
     description?: string;
-    studio?: string;
+    credit?: string;
     storyUrl?: string;
     linkLabel?: string;
     images?: ProjectImage[];
