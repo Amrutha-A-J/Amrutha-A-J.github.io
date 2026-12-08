@@ -2,8 +2,8 @@ import { useSyncExternalStore } from 'react';
 
 export type Theme = 'light' | 'dark';
 
-const getSnapshot = (): Theme => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
-const getServerSnapshot = (): Theme => 'dark';
+const getSnapshot = (): Theme => document.documentElement.dataset.theme === 'dark' ? 'dark' : 'light';
+const getServerSnapshot = (): Theme => 'light';
 
 const subscribe = (onChange: () => void) => {
     const observer = new MutationObserver(onChange);

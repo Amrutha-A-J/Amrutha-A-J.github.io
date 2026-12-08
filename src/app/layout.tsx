@@ -36,11 +36,11 @@ export const metadata: Metadata = {
     },
 };
 
-const themeScript = `(function(){try{var s=localStorage.getItem('theme');var t=s==='light'||s==='dark'?s:window.matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t}catch(e){document.documentElement.dataset.theme='dark'}})()`;
+const themeScript = `(function(){try{var s=localStorage.getItem('theme');var t=s==='dark'?'dark':'light';document.documentElement.dataset.theme=t;document.documentElement.style.colorScheme=t}catch(e){document.documentElement.dataset.theme='light'}})()`;
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
-        <html lang="en-CA" suppressHydrationWarning className={`${body.variable} ${mono.variable}`}>
+        <html lang="en-CA" data-theme="light" suppressHydrationWarning className={`${body.variable} ${mono.variable}`}>
             <head>
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
                 <noscript><style>{`.reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; }`}</style></noscript>

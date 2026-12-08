@@ -71,10 +71,10 @@
   --blob-opacity: 0.1;
   --nav-scrolled-bg: rgba(248, 245, 238, 0.86);
   --overlay-bg: rgba(255, 255, 255, 0.96);
-  --hero-overlay-start: rgba(0, 0, 0, 0.68);
-  --hero-overlay-mid: rgba(0, 0, 0, 0.46);
-  --hero-overlay-end: rgba(0, 0, 0, 0.28);
-  --hero-overlay-wash: rgba(248, 245, 238, 0.08);
+  --hero-overlay-start: rgba(0, 0, 0, 0.84);
+  --hero-overlay-mid: rgba(0, 0, 0, 0.7);
+  --hero-overlay-end: rgba(0, 0, 0, 0.6);
+  --hero-overlay-wash: rgba(0, 0, 0, 0.12);
   color-scheme: light;
 }
 

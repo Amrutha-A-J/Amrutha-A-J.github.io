@@ -124,7 +124,9 @@ const Header: React.FC<HeaderProps> = ({ data }) => {
                 </div>
             </nav>
 
+            <div className="scroll-progress" aria-hidden="true" />
             <header id="home">
+            <div className="hero-photo" aria-hidden="true" />
             <div className="hero">
                 <div className="hero-blob hero-blob-1" aria-hidden="true" />
                 <div className="hero-blob hero-blob-2" aria-hidden="true" />
@@ -132,7 +134,18 @@ const Header: React.FC<HeaderProps> = ({ data }) => {
                 <div className="hero-content">
                     <p className="hero-kicker">Hi, I&rsquo;m</p>
                     <h1 className="hero-name">
-                        {name}
+                        <span aria-label={name}>
+                            {[...name].map((char, index) => (
+                                <span
+                                    key={index}
+                                    aria-hidden="true"
+                                    className="hero-char"
+                                    style={{ animationDelay: `${0.2 + index * 0.04}s` }}
+                                >
+                                    {char === ' ' ? '\u00a0' : char}
+                                </span>
+                            ))}
+                        </span>
                         <span className="hero-aka">goes by Amy</span>
                     </h1>
                     <p className="hero-role">
