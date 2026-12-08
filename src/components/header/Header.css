@@ -75,7 +75,7 @@ header::before {
 
 .logo {
     font-family: var(--font-display);
-    font-weight: 700;
+    font-weight: 400;
     font-size: 26px;
     color: var(--text-primary) !important;
     letter-spacing: -0.01em;
@@ -442,7 +442,7 @@ header::before {
 .hero-aka {
     display: block;
     margin-top: 0.4rem;
-    font-family: var(--font-ibm-plex-mono), monospace;
+    font-family: var(--font-dm-mono), monospace;
     font-size: 0.8rem;
     font-weight: 400;
     letter-spacing: 0.04em;

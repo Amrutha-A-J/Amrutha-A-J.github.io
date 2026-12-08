@@ -2,11 +2,11 @@
   "main": {
     "name": "Amrutha Laxman",
     "occupation": "Systems Analyst & Full-Stack Developer",
-    "description": "I'm a full-stack software developer with {{EXPERIENCE}} years of experience building modern, scalable web applications. I enjoy creating clean, maintainable solutions that deliver great user experiences across the frontend, backend, and database layers.",
+    "description": "I build web and mobile applications that are easy to use and easy to maintain. With {{EXPERIENCE}} years of experience across the frontend, backend, and database, I like turning real problems into clear, reliable software.",
     "image": "profilepic.jpg",
-    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also take on independent web projects under the name Pixelmoose, building custom websites and applications for small businesses and nonprofits.",
-    "bio_p": "Outside of software development, I spend most of my time with my husband and our five rescue cats. I enjoy creating JavaScript and CSS experiments, crafting polished user interfaces, and volunteering with animal rescue organizations by fostering cats until they find their forever homes.",
-    "contactmessage": "Whether you have a project, a career opportunity, or simply want to connect, I'd love to hear from you.",
+    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer in Moose Jaw, Saskatchewan, with {{EXPERIENCE}} years of experience building web applications with React, TypeScript, Java, Python, PostgreSQL, and cloud tools. I'm happiest solving real problems for real people, and learning whatever the problem calls for. These days that means running the technology at the Moose Jaw & District Food Bank, on a platform I built myself. I also take on independent web projects under the name Pixelmoose, for small businesses and nonprofits.",
+    "bio_p": "Outside of work, I'm usually at home with my husband and our five rescue cats. I like building small JavaScript and CSS experiments, polishing an interface until it feels right, and fostering cats with local rescues until they find their forever homes.",
+    "contactmessage": "Whether it's a project, a role, or just a hello, I'd love to hear from you.",
     "email": "amrutha.laxman93@gmail.com",
     "phone": "+1 639-538-1185",
     "address": {
@@ -36,7 +36,7 @@
     ]
   },
   "resume": {
-    "skillmessage": "Technologies and tools I've used professionally throughout my software development career:",
+    "skillmessage": "The technologies I've used professionally across my software career.",
     "education": [
       {
         "school": "Saskatchewan Polytechnic",

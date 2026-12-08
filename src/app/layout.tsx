@@ -1,13 +1,13 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
-import { Fraunces, IBM_Plex_Mono, Manrope } from 'next/font/google';
+import { DM_Mono, DM_Sans, DM_Serif_Display } from 'next/font/google';
 import { siteDescription, siteTitle, siteUrl } from '../lib/site';
 import '../index.css';
 import '../App.css';
 
-const display = Fraunces({ subsets: ['latin'], display: 'swap', variable: '--font-fraunces' });
-const body = Manrope({ subsets: ['latin'], display: 'swap', variable: '--font-manrope' });
-const mono = IBM_Plex_Mono({ subsets: ['latin'], weight: ['400', '500'], display: 'swap', variable: '--font-ibm-plex-mono' });
+const display = DM_Serif_Display({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], display: 'swap', variable: '--font-dm-serif' });
+const body = DM_Sans({ subsets: ['latin'], display: 'swap', variable: '--font-dm-sans' });
+const mono = DM_Mono({ subsets: ['latin'], weight: ['400', '500'], display: 'swap', variable: '--font-dm-mono' });
 
 export const metadata: Metadata = {
     metadataBase: new URL(siteUrl),

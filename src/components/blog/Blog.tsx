@@ -11,7 +11,7 @@ export default function Blog({ data }: { data: BlogData }) {
                 <div className="section-head">
                     <span className="section-kicker">04 / From Pixelmoose</span>
                     <h2 className="section-title" id="blog-title">Stories behind <span>the work</span></h2>
-                    <p className="blog-intro">I write about the people I build for, the problems I solve, and how the software comes together.</p>
+                    <p className="blog-intro">I write about the people I build for, the problems we run into, and how the software comes together.</p>
                     <a className="blog-all" href="https://pixelmoose.ca/blog/" target="_blank" rel="noopener noreferrer">All posts on Pixelmoose <Icon name="arrow-right" /></a>
                 </div>
                 <div className="blog-grid">
