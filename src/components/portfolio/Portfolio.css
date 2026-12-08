@@ -35,3 +35,18 @@
     .project-caption { flex-basis: 100%; }
     .project-carousel-controls { margin-left: auto; }
 }
+
+/* Project screenshots drift slightly slower than the page, a gentle parallax. */
+@media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
+    @supports (animation-timeline: view()) {
+        .project-carousel {
+            animation: project-float linear both;
+            animation-timeline: view();
+        }
+
+        @keyframes project-float {
+            from { translate: 0 40px; }
+            to { translate: 0 -40px; }
+        }
+    }
+}

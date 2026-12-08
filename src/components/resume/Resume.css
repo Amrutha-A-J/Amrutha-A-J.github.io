@@ -198,3 +198,20 @@
         padding-left: 32px;
     }
 }
+
+/* The timeline line draws itself as you scroll (skipped where scroll timelines are unsupported). */
+@media (prefers-reduced-motion: no-preference) {
+    @supports (animation-timeline: view()) {
+        .timeline::before {
+            transform-origin: top;
+            animation: timeline-draw linear both;
+            animation-timeline: view();
+            animation-range: entry 15% cover 75%;
+        }
+
+        @keyframes timeline-draw {
+            from { transform: scaleY(0); }
+            to { transform: scaleY(1); }
+        }
+    }
+}
