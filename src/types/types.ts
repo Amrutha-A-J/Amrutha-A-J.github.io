@@ -38,6 +38,8 @@ export interface Work {
     title: string;
     years: string;
     description: string;
+    story?: string;
+    bullets_site_hidden?: boolean;
     bullets?: string[];
 }
 

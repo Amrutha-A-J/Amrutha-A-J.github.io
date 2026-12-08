@@ -19,32 +19,42 @@ const RevealGroup: React.FC<{ className: string; children: React.ReactNode }> = 
     );
 };
 
-const skillTier = (rating: number): string => {
-    if (rating >= 9) return 'Expert';
-    if (rating >= 7) return 'Advanced';
-    if (rating >= 5) return 'Proficient';
-    return 'Familiar';
+const CATEGORY_ORDER = ['Language', 'Library', 'Framework', 'Database', 'Cloud', 'Tool'];
+const CATEGORY_LABEL: Record<string, string> = {
+    Language: 'Languages',
+    Library: 'Libraries',
+    Framework: 'Frameworks',
+    Database: 'Databases',
+    Cloud: 'Cloud',
+    Tool: 'Tools & services',
 };
 
 const SkillsGrid: React.FC<{ skills: Skill[] }> = ({ skills }) => {
     const { ref, inView } = useInView<HTMLDivElement>();
+    const groups = CATEGORY_ORDER.map((category) => ({
+        category,
+        items: skills.filter((skill) => skill.category === category),
+    })).filter((group) => group.items.length > 0);
     return (
-        <div ref={ref} className={`skills-grid reveal-stagger${inView ? ' is-visible' : ''}`}>
-            {skills.map((skill) => {
-                const rating = parseInt(skill.level, 10);
-                const pct = Math.min(100, (rating / 10) * 100);
-                return (
-                    <div key={skill.name} className="skill-card">
-                        <div className="skill-card-head">
-                            <span className="skill-name">{skill.name}</span>
-                            <span className="skill-tier">{skillTier(rating)}</span>
-                        </div>
-                        <div className="skill-track">
-                            <span className="skill-fill" style={{ width: `${pct}%` }} />
-                        </div>
-                    </div>
-                );
-            })}
+        <div ref={ref} className={`skills-groups reveal-stagger${inView ? ' is-visible' : ''}`}>
+            {groups.map(({ category, items }) => (
+                <div key={category} className="skill-group">
+                    <h4 className="skill-group-title">{CATEGORY_LABEL[category] ?? category}</h4>
+                    <ul className="skill-chips">
+                        {items.map((skill) => (
+                            <li
+                                key={skill.name}
+                                className={`skill-chip${parseInt(skill.level, 10) >= 7 ? ' is-strong' : ''}`}
+                            >
+                                {skill.name}
+                            </li>
+                        ))}
+                    </ul>
+                </div>
+            ))}
+            <p className="skill-legend">
+                <span className="skill-chip is-strong">Highlighted</span> are the tools I reach for most.
+            </p>
         </div>
     );
 };
@@ -79,7 +89,14 @@ const Resume: React.FC<ResumeProps> = ({ data }) => {
                                     <span className="timeline-date">{job.years}</span>
                                     <h4>{job.title}</h4>
                                     <p className="timeline-org">{job.company}</p>
-                                    <p className="timeline-desc">{job.description}</p>
+                                    <p className="timeline-desc">{job.story ?? job.description}</p>
+                                    {job.bullets && job.bullets.length > 1 && !job.bullets_site_hidden && (
+                                        <ul className="timeline-bullets">
+                                            {job.bullets.map((bullet) => (
+                                                <li key={bullet}>{bullet}</li>
+                                            ))}
+                                        </ul>
+                                    )}
                                 </div>
                             </div>
                         ))}

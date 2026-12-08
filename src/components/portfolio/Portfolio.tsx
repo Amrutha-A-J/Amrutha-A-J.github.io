@@ -89,7 +89,7 @@ export default function Portfolio({ data }: { data: PortfolioData }) {
                 <div className="section-head">
                     <span className="section-kicker">03 / Selected Work</span>
                     <h2 className="section-title" id="portfolio-title">Things I&rsquo;ve <span>built</span></h2>
-                    <p className="portfolio-intro">I take on independent web projects under the <a href="https://pixelmoose.ca/" target="_blank" rel="noopener noreferrer">Pixelmoose</a> name. These are websites, applications, and tools I&rsquo;ve designed, built, and supported, including my work at the Moose Jaw &amp; District Food Bank.</p>
+                    <p className="portfolio-intro">I take on independent web projects under the <a href="https://pixelmoose.ca/" target="_blank" rel="noopener noreferrer">Pixelmoose</a> name. These are websites, applications, and tools I&rsquo;ve designed, built, and supported, including the Moose Jaw &amp; District Food Bank platform, which I started in my own time and now maintain full time.</p>
                 </div>
                 <div className="portfolio-projects">
                     {data.projects.map((project, index) => <Project project={project} number={index + 1} key={project.title} />)}
