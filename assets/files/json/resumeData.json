@@ -24,19 +24,9 @@
     ],
     "social": [
       {
-        "name": "facebook",
-        "url": "http://facebook.com/a.j.amrutha",
-        "className": "fa fa-facebook"
-      },
-      {
         "name": "linkedin",
         "url": "https://in.linkedin.com/in/amruthaaj",
         "className": "fa fa-linkedin"
-      },
-      {
-        "name": "instagram",
-        "url": "https://www.instagram.com/amruthaaj_/",
-        "className": "fa fa-instagram"
       },
       {
         "name": "github",
@@ -453,20 +443,6 @@
         "studio": "Pixelmoose",
         "storyUrl": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
         "linkLabel": "Read the story"
-      },
-      {
-        "title": "amruthaaj.com",
-        "category": "Personal portfolio website",
-        "image": "amruthaaj.com.jpg",
-        "technologies": "Next.js, React, TypeScript",
-        "url": "https://amruthaaj.com/"
-      },
-      {
-        "title": "Laxmanfitness.in",
-        "category": "Business website for a fitness equipment manufacturer",
-        "image": "laxmanfitness.jpg",
-        "technologies": "Google AMP, HTML, CSS",
-        "url": "https://laxmanfitness.in/"
       }
     ]
   },
