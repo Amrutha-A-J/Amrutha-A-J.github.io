@@ -1,38 +1,29 @@
-import { useEffect, useState } from 'react';
+import { useSyncExternalStore } from 'react';
 
 export type Theme = 'light' | 'dark';
 
-const getInitialTheme = (): Theme => {
-    try {
-        const savedTheme = localStorage.getItem('theme');
-        if (savedTheme === 'light' || savedTheme === 'dark') {
-            return savedTheme;
-        }
-    } catch {
-        /* localStorage unavailable (e.g. private browsing) */
-    }
+const getSnapshot = (): Theme => document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+const getServerSnapshot = (): Theme => 'dark';
 
-    if (window.matchMedia?.('(prefers-color-scheme: light)').matches) {
-        return 'light';
-    }
-
-    return document.documentElement.dataset.theme === 'light' ? 'light' : 'dark';
+const subscribe = (onChange: () => void) => {
+    const observer = new MutationObserver(onChange);
+    observer.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+    return () => observer.disconnect();
 };
 
 const useTheme = () => {
-    const [theme, setTheme] = useState<Theme>(getInitialTheme);
+    const theme = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
 
-    useEffect(() => {
-        document.documentElement.dataset.theme = theme;
-        document.documentElement.style.colorScheme = theme;
+    const toggleTheme = () => {
+        const nextTheme = getSnapshot() === 'dark' ? 'light' : 'dark';
+        document.documentElement.dataset.theme = nextTheme;
+        document.documentElement.style.colorScheme = nextTheme;
         try {
-            localStorage.setItem('theme', theme);
+            localStorage.setItem('theme', nextTheme);
         } catch {
-            /* localStorage unavailable (e.g. private browsing) */
+            /* The current theme still works when storage is unavailable. */
         }
-    }, [theme]);
-
-    const toggleTheme = () => setTheme((current) => (current === 'dark' ? 'light' : 'dark'));
+    };
 
     return { theme, toggleTheme };
 };

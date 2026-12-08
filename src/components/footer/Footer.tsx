@@ -1,5 +1,8 @@
+'use client';
+
 import React from 'react';
 import './Footer.css';
+import { DeveloperCredit } from './DeveloperCredit';
 import { Main } from '../../types/types';
 import Icon, { IconName } from '../icons/Icon';
 import useSmoothScroll from '../../hooks/useSmoothScroll';
@@ -35,9 +38,10 @@ const Footer: React.FC<FooterProps> = ({ data }) => {
     return (
         <footer>
             <div className="section-container footer-inner">
-                <p className="footer-copyright">
-                    &copy; {year} {data.name}. Designed &amp; built in Moose Jaw, Saskatchewan.
-                </p>
+                <div className="footer-copy">
+                    <p className="footer-copyright">&copy; {year} {data.name}.</p>
+                    <DeveloperCredit />
+                </div>
                 <ul className="footer-social">{networks}</ul>
             </div>
 

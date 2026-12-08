@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import './About.css';
 import { Main } from '../../types/types';
@@ -21,11 +23,11 @@ const About: React.FC<AboutProps> = ({ data }) => {
     if (!data) return null;
 
     const { name, image, bio, bio_p, address, email, resumedownload } = data;
-    const profilepic = `assets/img/${image}`;
-    const experience = Math.round(monthDiff(new Date(2018, 3), new Date()));
+    const profilepic = `/assets/img/${image}`;
+    const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
 
-    const formattedBio = bio.replace('{{EXPERIENCE}}', experience.toString());
-    const formattedBioP = bio_p.replace('{{EXPERIENCE}}', experience.toString());
+    const formattedBio = bio.replace('{{EXPERIENCE}}', `${experience}+`);
+    const formattedBioP = bio_p.replace('{{EXPERIENCE}}', `${experience}+`);
 
     const { city, state } = address;
 
@@ -43,7 +45,7 @@ const About: React.FC<AboutProps> = ({ data }) => {
                     <div className="about-grid">
                         <div className="about-media">
                             <div className="about-photo-ring">
-                                <img className="profile-pic" src={profilepic} alt={`${name} profile`} />
+                                <img className="profile-pic" src={profilepic} alt={`${name} profile`} width={400} height={400} loading="lazy" decoding="async" />
                             </div>
                             <div className="about-badge">
                                 <Icon name="briefcase" />

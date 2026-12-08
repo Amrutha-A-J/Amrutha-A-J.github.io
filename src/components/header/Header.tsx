@@ -1,3 +1,5 @@
+'use client';
+
 import React, { useState } from 'react';
 import useSmoothScroll from '../../hooks/useSmoothScroll';
 import useHighlightSection from '../../hooks/useHighlightSection';
@@ -23,6 +25,7 @@ const navItems = [
     { id: 'about', label: 'About' },
     { id: 'resume', label: 'Resume' },
     { id: 'portfolio', label: 'Portfolio' },
+    { id: 'blog', label: 'Blog' },
     { id: 'contact', label: 'Contact' },
 ];
 
@@ -41,10 +44,11 @@ const Header: React.FC<HeaderProps> = ({ data }) => {
     if (!data) return null;
 
     const { name, occupation, description, address, resumedownload } = data;
-    const experience = Math.round(monthDiff(new Date(2018, 3), new Date()));
-    const formattedDescription = description.replace('{{EXPERIENCE}}', experience.toString());
+    const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
+    const formattedDescription = description.replace('{{EXPERIENCE}}', `${experience}+`).replace(/[.!?]+$/, '');
     const { state } = address;
-    const firstName = name.split(' ')[0];
+    const [firstName, ...restName] = name.split(' ');
+    const lastName = restName.join(' ');
 
     const handleNavClick = (e: React.MouseEvent<HTMLElement>, id: string) => {
         smoothScroll(e, id);
@@ -70,6 +74,7 @@ const Header: React.FC<HeaderProps> = ({ data }) => {
                         aria-label="Back to top"
                     >
                         {firstName}
+                        {lastName && <span className="logo-last"> {lastName}</span>}
                         <span className="logo-dot">.</span>
                     </a>
 
@@ -126,7 +131,10 @@ const Header: React.FC<HeaderProps> = ({ data }) => {
 
                 <div className="hero-content">
                     <p className="hero-kicker">Hi, I&rsquo;m</p>
-                    <h1 className="hero-name">{name}</h1>
+                    <h1 className="hero-name">
+                        {name}
+                        <span className="hero-aka">goes by Amy</span>
+                    </h1>
                     <p className="hero-role">
                         <span>{occupation}</span>
                         <span className="cursor" aria-hidden="true" />

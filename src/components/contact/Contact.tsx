@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import './Contact.css';
 import { Main } from '../../types/types';
@@ -21,7 +23,7 @@ const Contact: React.FC<ContactProps> = ({ data }) => {
         <section id="contact">
             <div className="section-container">
                 <div ref={ref} className={`contact-panel glass-card reveal${inView ? ' is-visible' : ''}`}>
-                    <span className="section-kicker">05 / Get In Touch</span>
+                    <span className="section-kicker">06 / Get In Touch</span>
                     <h2 className="section-title">
                         Let&rsquo;s build something <span>great</span> together
                     </h2>

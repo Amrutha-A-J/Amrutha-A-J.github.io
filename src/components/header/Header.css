@@ -76,13 +76,19 @@ header::before {
 .logo {
     font-family: var(--font-display);
     font-weight: 700;
-    font-size: 20px;
+    font-size: 26px;
     color: var(--text-primary) !important;
     letter-spacing: -0.01em;
 }
 
+@media (max-width: 640px) {
+    .logo-last {
+        display: none;
+    }
+}
+
 .logo-dot {
-    color: var(--accent-teal);
+    color: var(--accent-olive);
 }
 
 .nav-actions {
@@ -108,8 +114,8 @@ header::before {
 }
 
 .theme-toggle:hover {
-    border-color: var(--accent-teal);
-    color: var(--accent-teal);
+    border-color: var(--accent-olive);
+    color: var(--accent-olive);
 }
 
 .nav-toggle {
@@ -202,7 +208,7 @@ header::before {
 .hero-kicker {
     font-family: var(--font-mono);
     font-size: 16px;
-    color: var(--accent-teal);
+    color: var(--accent-olive);
     margin-bottom: 10px;
 }
 
@@ -228,7 +234,7 @@ header::before {
     width: 2px;
     height: 1.1em;
     margin-left: 4px;
-    background: var(--accent-teal);
+    background: var(--accent-olive);
     animation: blink 1s step-end infinite;
 }
 
@@ -294,8 +300,8 @@ header::before {
 }
 
 .hero-social li a:hover {
-    color: var(--accent-teal);
-    border-color: var(--accent-teal);
+    color: var(--accent-olive);
+    border-color: var(--accent-olive);
     transform: translateY(-2px);
 }
 
@@ -323,8 +329,8 @@ header::before {
 }
 
 .scroll-cue:hover {
-    color: var(--accent-teal);
-    border-color: var(--accent-teal);
+    color: var(--accent-olive);
+    border-color: var(--accent-olive);
 }
 
 @keyframes bob {
@@ -430,4 +436,14 @@ header::before {
         width: 100%;
         justify-content: center;
     }
+}
+
+.hero-aka {
+    display: block;
+    margin-top: 0.4rem;
+    font-family: var(--font-ibm-plex-mono), monospace;
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.04em;
+    opacity: 0.6;
 }

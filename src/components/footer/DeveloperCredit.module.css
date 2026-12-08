@@ -1,0 +1,44 @@
+/* The signature follows each site's text color in light and dark mode. */
+.credit {
+  display: inline-grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  justify-content: center;
+  gap: 0.3125rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.signature {
+  display: block;
+  width: 3rem;
+  height: auto;
+  fill: currentColor;
+}
+
+.destination {
+  grid-column: 1 / -1;
+  display: inline-flex;
+  justify-content: center;
+  gap: 0.3125rem;
+}
+
+.domain {
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.credit:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+@media (min-width: 768px) {
+  .destination {
+    justify-content: flex-start;
+  }
+}

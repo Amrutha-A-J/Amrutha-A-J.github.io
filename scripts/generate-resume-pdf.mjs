@@ -10,7 +10,7 @@ import puppeteer from 'puppeteer';
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, 'public/assets/files/json/resumeData.json');
-const OUTPUT_PATH = path.join(ROOT, 'public/assets/files/pdf/Amrutha_Adiyath_Resume.pdf');
+const OUTPUT_PATH = path.join(ROOT, 'public/assets/files/pdf/Amrutha_Laxman_Resume.pdf');
 
 const ICONS = {
     home: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/>',
@@ -42,13 +42,15 @@ const monthDiff = (from, to) => (to.getMonth() - from.getMonth() + 12 * (to.getF
 
 function buildHtml(data) {
     const { main, resume } = data;
-    const { education, work, skills, volunteer, certifications } = resume;
+    const { education, skills, volunteer, certifications } = resume;
+    // Cybrilla (2016 internship) is left off the downloadable résumé.
+    const work = resume.work.filter((job) => !job.company.startsWith('Cybrilla'));
 
-    const experience = Math.round(monthDiff(new Date(2018, 3), new Date()));
-    const summary = escapeHtml(main.description.replace('{{EXPERIENCE}}', experience.toString()));
+    const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
+    const summary = escapeHtml(main.description.replace('{{EXPERIENCE}}', `${experience}+`));
 
     const stateAbbr = STATE_ABBR[main.address.state] || main.address.state;
-    const addressLine = `${escapeHtml(main.address.city)}, ${escapeHtml(stateAbbr)} ${escapeHtml(main.address.zip)}`;
+    const addressLine = `${escapeHtml(main.address.city)}, ${escapeHtml(stateAbbr)}`;
 
     const findSocial = (name) => main.social.find((s) => s.name === name)?.url ?? '';
 
@@ -74,7 +76,7 @@ function buildHtml(data) {
         (acc[category] ??= []).push(skill.name);
         return acc;
     }, {});
-    const categoryOrder = ['Language', 'Library', 'Framework', 'Database', 'Tool', 'Other'];
+    const categoryOrder = ['Language', 'Library', 'Framework', 'Database', 'Cloud', 'Tool', 'Other'];
     const pluralize = (category) => (category.endsWith('y') ? `${category.slice(0, -1)}ies` : `${category}s`);
     const skillsHtml = Object.keys(skillsByCategory)
         .sort((a, b) => categoryOrder.indexOf(a) - categoryOrder.indexOf(b))
@@ -85,6 +87,23 @@ function buildHtml(data) {
             ]
                 .map(escapeHtml)
                 .join(', ')}</p>`
+        )
+        .join('');
+
+    const featuredTitles = ['Moose Jaw Food Bank Booking + Admin', 'Brittany Niemi Rescues', 'Moose Jaw Food Bank Mobile App'];
+    const projectsHtml = featuredTitles
+        .map((title) => data.portfolio.projects.find((p) => p.title === title))
+        .filter(Boolean)
+        .map(
+            (proj) => `
+      <div class="entry">
+        <div class="entry-meta">
+          <h3>${escapeHtml(proj.title)}</h3>
+          <p class="org">${escapeHtml(proj.technologies)}</p>
+          <p class="date">${escapeHtml(stripUrl(proj.url))}</p>
+        </div>
+        <p class="cert-desc">${escapeHtml(proj.description)}</p>
+      </div>`
         )
         .join('');
 
@@ -274,6 +293,10 @@ function buildHtml(data) {
     <section>
       <h2 class="section-title">Skills</h2>
       ${skillsHtml}
+    </section>
+    <section>
+      <h2 class="section-title">Selected Projects</h2>
+      ${projectsHtml}
     </section>
     <section>
       <h2 class="section-title">Education</h2>

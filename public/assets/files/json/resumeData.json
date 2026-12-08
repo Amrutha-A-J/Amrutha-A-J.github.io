@@ -1,22 +1,20 @@
 {
   "main": {
-    "name": "Amrutha Adiyath",
+    "name": "Amrutha Laxman",
     "occupation": "Full-Stack Software Developer",
     "description": "I'm a full-stack software developer with {{EXPERIENCE}} years of experience building modern, scalable web applications. I enjoy creating clean, maintainable solutions that deliver great user experiences across the frontend, backend, and database layers.",
     "image": "profilepic.jpg",
-    "bio": "Hi, I'm Amrutha Adiyath, a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier.",
+    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also run Pixelmoose, my solo software studio, where I design, build, and support custom websites and applications for small businesses and nonprofits.",
     "bio_p": "Outside of software development, I spend most of my time with my husband and our five rescue cats. I enjoy creating JavaScript and CSS experiments, crafting polished user interfaces, and volunteering with animal rescue organizations by fostering cats until they find their forever homes.",
     "contactmessage": "Whether you have a project, a career opportunity, or simply want to connect, I'd love to hear from you.",
     "email": "amrutha.laxman93@gmail.com",
     "phone": "+1 639-538-1185",
     "address": {
-      "street": "Athabasca St E",
       "city": "Moose Jaw",
-      "state": "Saskatchewan",
-      "zip": "S6H0M7"
+      "state": "Saskatchewan"
     },
     "website": "https://amruthaaj.com",
-    "resumedownload": "./assets/files/pdf/Amrutha_Adiyath_Resume.pdf",
+    "resumedownload": "/assets/files/pdf/Amrutha_Laxman_Resume.pdf",
     "funFacts": [
       "I write software professionally and rescue cats in my free time.",
       "Originally from Thrissur, Kerala—now happily navigating Saskatchewan winters.",
@@ -26,19 +24,9 @@
     ],
     "social": [
       {
-        "name": "facebook",
-        "url": "http://facebook.com/a.j.amrutha",
-        "className": "fa fa-facebook"
-      },
-      {
         "name": "linkedin",
         "url": "https://in.linkedin.com/in/amruthaaj",
         "className": "fa fa-linkedin"
-      },
-      {
-        "name": "instagram",
-        "url": "https://www.instagram.com/amruthaaj_/",
-        "className": "fa fa-instagram"
       },
       {
         "name": "github",
@@ -47,10 +35,8 @@
       }
     ]
   },
-
   "resume": {
     "skillmessage": "Technologies and tools I've used professionally throughout my software development career:",
-
     "education": [
       {
         "school": "Saskatchewan Polytechnic",
@@ -61,23 +47,45 @@
       {
         "school": "Government Engineering College, Palakkad (Calicut University)",
         "degree": "Bachelor of Technology in Computer Science and Engineering",
-        "graduated": "2017",
+        "graduated": "2019",
         "description": "Built a strong foundation in computer science through algorithms, data structures, software engineering, and web technologies. During this time, I developed personal and freelance websites that helped launch my professional software development career."
       }
     ],
-
     "work": [
       {
+        "company": "Pixelmoose (solo software studio)",
+        "title": "Founder & Full-Stack Developer",
+        "years": "Ongoing",
+        "description": "Design, build, and support custom websites, web apps, and mobile apps for small businesses and nonprofits.",
+        "bullets": [
+          "Built and launched a Next.js, Cloudflare Workers, D1, and R2 platform for a cat rescue, with adoption and foster applications and a private admin.",
+          "Delivered the Moose Jaw Food Bank website, booking and admin app, Android and iOS apps, and phone and text booking system.",
+          "Handle design, development, deployment, hosting, and ongoing support for each client."
+        ],
+        "technologies": [
+          "Next.js",
+          "React",
+          "TypeScript",
+          "Cloudflare Workers",
+          "PostgreSQL",
+          "Programmable IVR (Twilio)",
+          "Capacitor"
+        ]
+      },
+      {
         "company": "Moose Jaw & District Food Bank",
-        "title": "Technical and Client Resource Coordinator",
-        "years": "January 2025 - Present",
+        "title": "IT and Digital Services Coordinator",
+        "years": "March 2025 - Present",
         "description": "Lead the design, development, and maintenance of custom web and mobile applications that support client services, volunteer management, and appointment scheduling for a high-demand nonprofit. Automated manual processes, improved operational efficiency, and introduced reporting tools that enable better decision-making.",
         "bullets": [
-          "Architect, develop, deploy, and maintain full-stack web and mobile applications used daily by staff, volunteers, and clients.",
-          "Built an automated IVR appointment booking system, making services accessible for clients without smartphones.",
-          "Reduced administrative workload by automating scheduling workflows and repetitive business processes.",
-          "Provide ongoing technical training and support for staff and volunteers.",
-          "Improved reporting accuracy, database performance, and operational efficiency through process optimization."
+          "Compared existing tools, proposed building a custom platform to the executive director and board, and delivered it as four connected products on one backend: web app, Android and iOS apps, phone and text booking, and the public website.",
+          "Enforced booking rules, usage limits, and eligibility in the system itself, so every channel follows the same policy and staff no longer check by hand.",
+          "Built phone and text appointment booking (programmable IVR and SMS) reduced to about two questions, so clients without smartphones can book, cancel, or reschedule on their own.",
+          "Shipped Capacitor-based Android and iOS apps with biometric sign-in; the Android app is published on Google Play.",
+          "Added reporting dashboards and trend comparisons for leadership and funders, with about 20-30% fewer reporting errors, about 10% fewer walk-ins, and about 20% higher volunteer engagement.",
+          "Automated newsletters for four audiences and transactional email, and synced the website from the app so information is entered once.",
+          "Built a closest-food-bank finder and a community resource finder with transit route planning using the 211 Saskatchewan API.",
+          "Chose fixed-cost AWS Lightsail hosting, made settings configurable in-app with helper text and documentation, and led the Microsoft 365 to Google Workspace migration for about 15 users."
         ],
         "technologies": [
           "React",
@@ -85,7 +93,18 @@
           "Express.js",
           "AWS Lightsail",
           "PostgreSQL",
-          "Vite"
+          "Vite",
+          "Capacitor",
+          "Programmable IVR (Twilio)"
+        ]
+      },
+      {
+        "company": "Moose Jaw & District Food Bank",
+        "title": "Technical Administrative Assistant",
+        "years": "January 2025 - February 2025",
+        "description": "Began at the food bank supporting technical and administrative work before moving into the coordinator role.",
+        "bullets": [
+          "Began at the food bank supporting technical and administrative work before moving into the coordinator role."
         ]
       },
       {
@@ -100,7 +119,7 @@
       },
       {
         "company": "QBurst Technologies",
-        "title": "Full-Stack Developer",
+        "title": "Senior Software Developer",
         "years": "March 2018 - July 2023",
         "description": "Designed and delivered enterprise-scale web applications across the full technology stack using React, Java, Python, Node.js, and PostgreSQL. Collaborated with cross-functional teams to build reliable, high-performance software for global clients.",
         "bullets": [
@@ -121,7 +140,6 @@
         ]
       }
     ],
-
     "skills": [
       {
         "name": "JavaScript",
@@ -135,7 +153,7 @@
       },
       {
         "name": "React",
-        "level": "8",
+        "level": "9",
         "category": "Library"
       },
       {
@@ -144,19 +162,54 @@
         "category": "Database"
       },
       {
+        "name": "TypeScript",
+        "level": "8",
+        "category": "Language"
+      },
+      {
         "name": "AWS",
         "level": "7",
         "category": "Cloud"
       },
       {
-        "name": "TypeScript",
+        "name": "Next.js",
+        "level": "7",
+        "category": "Framework"
+      },
+      {
+        "name": "Cloudflare Workers",
         "level": "6",
-        "category": "Language"
+        "category": "Cloud"
+      },
+      {
+        "name": "Programmable IVR & SMS (Twilio)",
+        "level": "6",
+        "category": "Tool"
+      },
+      {
+        "name": "Capacitor",
+        "level": "6",
+        "category": "Framework"
       },
       {
         "name": "Node.js / Express.js",
         "level": "6",
         "category": "Framework"
+      },
+      {
+        "name": "Angular",
+        "level": "6",
+        "category": "Framework"
+      },
+      {
+        "name": "NestJS",
+        "level": "6",
+        "category": "Framework"
+      },
+      {
+        "name": "Mantine",
+        "level": "6",
+        "category": "Library"
       },
       {
         "name": "Java Spring",
@@ -167,6 +220,16 @@
         "name": "MongoDB",
         "level": "5",
         "category": "Database"
+      },
+      {
+        "name": "Kafka",
+        "level": "5",
+        "category": "Tool"
+      },
+      {
+        "name": "Brevo",
+        "level": "5",
+        "category": "Tool"
       },
       {
         "name": "Vue",
@@ -184,7 +247,6 @@
         "category": "Language"
       }
     ],
-
     "volunteer": [
       {
         "organization": "SCRAPS Moose Jaw",
@@ -199,7 +261,6 @@
         "description": "Rescued, rehabilitated, and fostered stray cats while supporting local animal welfare initiatives and adoption efforts."
       }
     ],
-
     "certifications": [
       {
         "name": "IELTS",
@@ -208,57 +269,224 @@
       }
     ]
   },
-
   "portfolio": {
     "projects": [
       {
-        "title": "amruthaaj.com",
-        "category": "Personal portfolio website",
-        "image": "amruthaaj.com.jpg",
-        "technologies": "React, TypeScript",
-        "url": "https://amruthaaj.com/"
+        "title": "Brittany Niemi Rescues",
+        "category": "Cat adoption website and rescue administration",
+        "technologies": "Next.js, Cloudflare Workers, D1, R2",
+        "url": "https://bnrescues.com/",
+        "image": "/assets/img/pixelmoose/bnrescues/01.webp",
+        "images": [
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/01.webp",
+            "alt": "Brittany Niemi Rescues homepage in dark mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/02.webp",
+            "alt": "Brittany Niemi Rescues homepage in light mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/03.webp",
+            "alt": "Homepage on a phone in light and dark mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/04.webp",
+            "alt": "Adoptable cats listing with filters"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/05.webp",
+            "alt": "Cat profile page with photo gallery"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/06.webp",
+            "alt": "Cat listing and profile on a phone"
+          },
+          {
+            "src": "/assets/img/pixelmoose/bnrescues/07.webp",
+            "alt": "Foster application form"
+          }
+        ],
+        "description": "A searchable home for adoptable cats, with adoption and foster applications and a private admin for the rescue.",
+        "studio": "Pixelmoose",
+        "storyUrl": "https://pixelmoose.ca/blog/building-bnrescues/",
+        "linkLabel": "Visit project"
       },
       {
-        "title": "Moose Jaw Food Bank Platform",
-        "category": "End-to-end client, volunteer, and appointment management system",
-        "image": "mj-foodbank-app-cover.png",
-        "technologies": "React, Scheduling, PostgreSQL",
-        "url": "https://mjfoodbank.org/"
+        "title": "Moose Jaw Food Bank Website",
+        "category": "Public website and community resources",
+        "technologies": "Next.js, Mantine, AWS Lightsail",
+        "url": "https://mjfoodbank.org/",
+        "image": "/assets/img/pixelmoose/mjfoodbank-site/01.webp",
+        "images": [
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/01.webp",
+            "alt": "Moose Jaw Food Bank homepage in light mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/02.webp",
+            "alt": "Moose Jaw Food Bank homepage in dark mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/03.webp",
+            "alt": "Food bank homepage on a phone in light and dark mode"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/04.webp",
+            "alt": "Get food page"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/05.webp",
+            "alt": "Volunteer page"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/06.webp",
+            "alt": "Get food and volunteer pages on a phone"
+          },
+          {
+            "src": "/assets/img/pixelmoose/mjfoodbank-site/07.webp",
+            "alt": "Community resources page"
+          }
+        ],
+        "description": "A multilingual website connecting visitors with food support, volunteering, donations, and local resources.",
+        "studio": "Pixelmoose",
+        "storyUrl": "https://pixelmoose.ca/blog/rebuilding-mjfoodbank-org/",
+        "linkLabel": "Visit project"
+      },
+      {
+        "title": "Moose Jaw Food Bank Booking + Admin",
+        "category": "Client booking and food bank operations",
+        "technologies": "React, Node.js, PostgreSQL, AWS Lightsail",
+        "url": "https://app.mjfoodbank.org/",
+        "image": "/assets/img/pixelmoose/foodbank-web/01.webp",
+        "images": [
+          {
+            "src": "/assets/img/pixelmoose/foodbank-web/01.webp",
+            "alt": "Moose Jaw Food Bank web app overview"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-web/02.webp",
+            "alt": "Mobile client booking view"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-web/03.webp",
+            "alt": "Visit trends dashboard"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-web/04.webp",
+            "alt": "Warehouse operations dashboard"
+          }
+        ],
+        "description": "A shared system for appointments, volunteer shifts, warehouse records, donations, staff timesheets, and reporting.",
+        "studio": "Pixelmoose",
+        "storyUrl": "https://pixelmoose.ca/blog/foodbank-booking-app/",
+        "linkLabel": "Visit project"
       },
       {
         "title": "Moose Jaw Food Bank Mobile App",
-        "category": "Mobile application for appointment booking and client services",
-        "image": "mj-foodbank-android-cover.png",
-        "technologies": "Android, Mobile UI, Scheduling",
-        "url": "https://mjfoodbank.org/"
+        "category": "Android and iOS applications",
+        "technologies": "React, Capacitor, Android, iOS",
+        "url": "https://play.google.com/store/apps/details?id=org.mjfoodbank.app.twa",
+        "image": "/assets/img/pixelmoose/foodbank-android/01.webp",
+        "images": [
+          {
+            "src": "/assets/img/pixelmoose/foodbank-android/01.webp",
+            "alt": "Moose Jaw Food Bank mobile app overview"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-android/02.webp",
+            "alt": "Android app home screen"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-android/03.webp",
+            "alt": "Android booking calendar"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-android/04.webp",
+            "alt": "Android visit details screen"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-android/05.webp",
+            "alt": "Android appointment workflow screen"
+          }
+        ],
+        "description": "Booking and visit history on Android and iOS, built from the same application with biometric sign-in.",
+        "studio": "Pixelmoose",
+        "storyUrl": "https://pixelmoose.ca/blog/foodbank-mobile-apps/",
+        "linkLabel": "Google Play"
       },
       {
-        "title": "Food Bank IVR Booking System",
-        "category": "Automated telephone appointment scheduling platform",
-        "image": "ivr-cover.png",
-        "technologies": "IVR, Automation, Scheduling",
-        "url": "https://mjfoodbank.org/"
+        "title": "Food Bank Phone + Text Booking",
+        "category": "Accessible appointment scheduling",
+        "technologies": "Twilio Studio, IVR, SMS, API Integration",
+        "url": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
+        "image": "/assets/img/pixelmoose/foodbank-ivr/01.webp",
+        "images": [
+          {
+            "src": "/assets/img/pixelmoose/foodbank-ivr/01.webp",
+            "alt": "Phone and text booking system overview"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-ivr/02.webp",
+            "alt": "IVR call flow"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-ivr/03.webp",
+            "alt": "SMS booking confirmation"
+          },
+          {
+            "src": "/assets/img/pixelmoose/foodbank-ivr/04.webp",
+            "alt": "IVR admin tools"
+          }
+        ],
+        "description": "Voice and text appointment booking connected to the same live schedule and eligibility rules as the web app.",
+        "studio": "Pixelmoose",
+        "storyUrl": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
+        "linkLabel": "Read the story"
+      }
+    ]
+  },
+  "blog": {
+    "posts": [
+      {
+        "title": "Building a home online for Brittany Niemi Rescues",
+        "url": "https://pixelmoose.ca/blog/building-bnrescues/",
+        "date": "2026-10-27",
+        "readingTime": "7 min read",
+        "excerpt": "Building a cat adoption site and rescue admin with Next.js, while keeping monthly hosting costs at zero.",
+        "image": "/assets/img/pixelmoose/bnrescues/01.webp"
       },
       {
-        "title": "Laxmanfitness.in",
-        "category": "Business website for a fitness equipment manufacturer",
-        "image": "laxmanfitness.jpg",
-        "technologies": "Google AMP, HTML, CSS",
-        "url": "https://laxmanfitness.in/"
+        "title": "Moving the Moose Jaw Food Bank off WordPress",
+        "url": "https://pixelmoose.ca/blog/rebuilding-mjfoodbank-org/",
+        "date": "2026-10-24",
+        "readingTime": "7 min read",
+        "excerpt": "Replacing WordPress with a custom website that connects directly to the food bank’s booking system.",
+        "image": "/assets/img/pixelmoose/mjfoodbank-site/01.webp"
       },
       {
-        "title": "The Verge Landing Page Clone",
-        "category": "Pixel-perfect recreation of The Verge homepage",
-        "image": "verge.jpg",
-        "technologies": "HTML, CSS, JavaScript",
-        "url": "https://amruthaaj.com/TheVerge.com/"
+        "title": "Putting the food bank in people’s pockets",
+        "url": "https://pixelmoose.ca/blog/foodbank-mobile-apps/",
+        "date": "2026-03-24",
+        "readingTime": "8 min read",
+        "excerpt": "Taking the food bank’s web app to Android and iOS with Capacitor, including the challenges of publishing to both stores.",
+        "image": "/assets/img/pixelmoose/foodbank-android/01.webp"
       },
       {
-        "title": "Hangman",
-        "category": "Interactive word guessing game",
-        "image": "hangman.jpg",
-        "technologies": "React, HTML",
-        "url": "https://amruthaaj.com/hangman/"
+        "title": "Booking a food bank visit by phone or text",
+        "url": "https://pixelmoose.ca/blog/foodbank-phone-text-booking/",
+        "date": "2026-01-21",
+        "readingTime": "7 min read",
+        "excerpt": "Making appointments accessible without internet through Twilio voice and SMS flows connected to live booking rules.",
+        "image": "/assets/img/pixelmoose/foodbank-ivr/01.webp"
+      },
+      {
+        "title": "From phone tag to a booking app",
+        "url": "https://pixelmoose.ca/blog/foodbank-booking-app/",
+        "date": "2025-09-16",
+        "readingTime": "10 min read",
+        "excerpt": "How a reporting spreadsheet grew into a system for bookings, volunteers, warehouse operations, and staff administration.",
+        "image": "/assets/img/pixelmoose/foodbank-web/01.webp"
       }
     ]
   }

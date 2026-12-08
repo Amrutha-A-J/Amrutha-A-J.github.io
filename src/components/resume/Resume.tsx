@@ -1,11 +1,13 @@
+'use client';
+
 import React from 'react';
 import './Resume.css';
-import { ResumeData, Skill } from '../../types/types';
+import { Resume as ResumeContent, Skill } from '../../types/types';
 import Icon from '../icons/Icon';
 import useInView from '../../hooks/useInView';
 
 interface ResumeProps {
-    data: ResumeData;
+    data: ResumeContent;
 }
 
 const RevealGroup: React.FC<{ className: string; children: React.ReactNode }> = ({ className, children }) => {
@@ -38,7 +40,7 @@ const SkillsGrid: React.FC<{ skills: Skill[] }> = ({ skills }) => {
                             <span className="skill-tier">{skillTier(rating)}</span>
                         </div>
                         <div className="skill-track">
-                            <span className="skill-fill" style={{ width: inView ? `${pct}%` : '0%' }} />
+                            <span className="skill-fill" style={{ width: `${pct}%` }} />
                         </div>
                     </div>
                 );

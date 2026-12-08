@@ -8,18 +8,18 @@
   --text-primary: #f7f1e3;
   --text-secondary: #a89f8a;
   --text-muted: #6f6858;
-  --accent-teal: #0e9488;
+  --accent-olive: #a6b56b;
   --accent-gold: #e0a63e;
   --accent-terracotta: #d97a52;
-  --accent-teal-soft: rgba(14, 148, 136, 0.14);
-  --accent-teal-border: rgba(14, 148, 136, 0.3);
+  --accent-olive-soft: rgba(166, 181, 107, 0.14);
+  --accent-olive-border: rgba(166, 181, 107, 0.3);
   --accent-gold-soft: rgba(224, 166, 62, 0.15);
   --track-bg: rgba(250, 240, 210, 0.09);
   --ink: #f7f1e3;
   --on-ink: #14140f;
-  --font-display: 'Fraunces', 'Manrope', serif;
-  --font-body: 'Manrope', system-ui, sans-serif;
-  --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+  --font-display: var(--font-fraunces), var(--font-manrope), serif;
+  --font-body: var(--font-manrope), system-ui, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
   --radius-lg: 24px;
   --radius-md: 16px;
   --radius-sm: 10px;
@@ -57,14 +57,14 @@
   --text-primary: #18201b;
   --text-secondary: #4f5b51;
   --text-muted: #7a8378;
-  --accent-teal: #08776d;
+  --accent-olive: #5d6b32;
   --accent-gold: #b87917;
   --accent-terracotta: #b85e42;
-  --accent-teal-soft: rgba(8, 119, 109, 0.11);
-  --accent-teal-border: rgba(8, 119, 109, 0.26);
+  --accent-olive-soft: rgba(93, 107, 50, 0.11);
+  --accent-olive-border: rgba(93, 107, 50, 0.26);
   --accent-gold-soft: rgba(184, 121, 23, 0.13);
   --track-bg: rgba(31, 42, 35, 0.11);
-  --ink: #17332f;
+  --ink: #3e4826;
   --on-ink: #ffffff;
   --shadow-soft: 0 18px 48px rgba(31, 42, 35, 0.11);
   --grid-line: rgba(31, 42, 35, 0.055);
@@ -125,7 +125,7 @@ ul, ol {
 
 a {
   font-weight: 500;
-  color: var(--accent-teal);
+  color: var(--accent-olive);
   text-decoration: inherit;
   transition: color 0.2s ease-in-out;
 }
@@ -173,3 +173,6 @@ button {
     scroll-behavior: auto !important;
   }
 }
+
+.skip-link { position: fixed; top: 12px; left: 12px; z-index: 9999; padding: 12px 20px; background: var(--bg); color: var(--text-primary); transform: translateY(-200%); }
+.skip-link:focus { transform: translateY(0); }

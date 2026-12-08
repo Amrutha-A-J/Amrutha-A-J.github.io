@@ -1,3 +1,5 @@
+'use client';
+
 import React from 'react';
 import './Personal.css';
 import { Main } from '../../types/types';
@@ -19,7 +21,7 @@ const Personal: React.FC<PersonalProps> = ({ data }) => {
             <div className="section-container">
                 <div ref={ref} className={`reveal${inView ? ' is-visible' : ''}`}>
                     <div className="section-head">
-                        <span className="section-kicker">04 / Beyond the Code</span>
+                        <span className="section-kicker">05 / Beyond the Code</span>
                         <h2 className="section-title">
                             A little <span>about me</span>
                         </h2>

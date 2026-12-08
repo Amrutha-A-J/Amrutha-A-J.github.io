@@ -1,8 +1,6 @@
 export interface Address {
-    street: string;
     city: string;
     state: string;
-    zip: string;
 }
 
 export interface Social {
@@ -62,7 +60,7 @@ export interface Certification {
     description: string;
 }
 
-export interface ResumeData {
+export interface Resume {
     skillmessage: string;
     education: Education[];
     work: Work[];
@@ -75,7 +73,12 @@ export interface PortfolioProject {
     title: string;
     category: string;
     image: string;
-    technologies: string,
+    technologies: string;
+    description?: string;
+    studio?: string;
+    storyUrl?: string;
+    linkLabel?: string;
+    images?: ProjectImage[];
     url: string;
 }
 
@@ -85,6 +88,25 @@ export interface PortfolioData {
 
 export interface ResumeData {
     main: Main;
-    resume: ResumeData;
+    resume: Resume;
     portfolio: PortfolioData;
+    blog: BlogData;
+}
+
+export interface ProjectImage {
+    src: string;
+    alt: string;
+}
+
+export interface BlogPost {
+    title: string;
+    url: string;
+    date: string;
+    readingTime: string;
+    excerpt: string;
+    image: string;
+}
+
+export interface BlogData {
+    posts: BlogPost[];
 }

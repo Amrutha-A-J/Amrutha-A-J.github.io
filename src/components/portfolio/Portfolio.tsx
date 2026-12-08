@@ -1,70 +1,100 @@
-import React from 'react';
-import './Portfolio.css';
-import { PortfolioData } from '../../types/types';
+'use client';
+
+import { useRef, useState } from 'react';
+import type { PortfolioData, PortfolioProject, ProjectImage } from '../../types/types';
 import Icon from '../icons/Icon';
-import useInView from '../../hooks/useInView';
+import './Portfolio.css';
 
-interface PortfolioProps {
-    data: PortfolioData;
-}
+function ProjectCarousel({ title, images }: { title: string; images: ProjectImage[] }) {
+    const track = useRef<HTMLDivElement>(null);
+    const [active, setActive] = useState(0);
 
-const Portfolio: React.FC<PortfolioProps> = ({ data }) => {
-    const { ref: headRef, inView: headInView } = useInView<HTMLDivElement>();
-    const { ref: gridRef, inView: gridInView } = useInView<HTMLDivElement>();
-
-    if (!data) return null;
+    const moveTo = (index: number) => {
+        const node = track.current;
+        if (!node) return;
+        const next = (index + images.length) % images.length;
+        node.scrollTo({
+            left: next * node.clientWidth,
+            behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth',
+        });
+    };
 
     return (
-        <section id="portfolio">
-            <div className="section-container">
-                <div ref={headRef} className={`section-head reveal${headInView ? ' is-visible' : ''}`}>
-                    <span className="section-kicker">03 / Selected Work</span>
-                    <h2 className="section-title">
-                        Things I&rsquo;ve <span>built</span>
-                    </h2>
+        <div className="project-carousel" role="region" aria-roledescription="carousel" aria-label={`${title} screenshots`}>
+            <div
+                className="project-carousel-track"
+                ref={track}
+                tabIndex={images.length > 1 ? 0 : undefined}
+                aria-label="Project images. Use left and right arrow keys to browse."
+                onScroll={(event) => {
+                    const node = event.currentTarget;
+                    setActive(Math.round(node.scrollLeft / node.clientWidth));
+                }}
+                onKeyDown={(event) => {
+                    if (event.key === 'ArrowRight' || event.key === 'ArrowLeft') {
+                        event.preventDefault();
+                        moveTo(active + (event.key === 'ArrowRight' ? 1 : -1));
+                    }
+                }}
+            >
+                {images.map((image, index) => (
+                    <div className="project-slide" key={image.src} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${images.length}`}>
+                        <img src={image.src} alt={image.alt} width={1200} height={800} loading="lazy" decoding="async" />
+                    </div>
+                ))}
+            </div>
+            <div className="project-carousel-footer">
+                <p className="project-caption" aria-live="polite">{images[active]?.alt}</p>
+                {images.length > 1 && (
+                    <div className="project-carousel-controls">
+                        <span className="project-counter" aria-live="polite">{String(active + 1).padStart(2, '0')} / {String(images.length).padStart(2, '0')}</span>
+                        <button type="button" onClick={() => moveTo(active - 1)} aria-label="Previous image"><Icon name="arrow-right" className="previous-arrow" /></button>
+                        <button type="button" onClick={() => moveTo(active + 1)} aria-label="Next image"><Icon name="arrow-right" /></button>
+                    </div>
+                )}
+            </div>
+        </div>
+    );
+}
+
+function Project({ project, number }: { project: PortfolioProject; number: number }) {
+    const image = project.image.startsWith('/') ? project.image : `/assets/img/portfolio/${project.image}`;
+    const images = project.images ?? [{ src: image, alt: project.title }];
+
+    return (
+        <article className="portfolio-project">
+            <div className="project-details">
+                <span className="project-number">{String(number).padStart(2, '0')}</span>
+                <p className="project-category">{project.category}</p>
+                <h3>{project.title}</h3>
+                {project.studio && <p className="project-credit">Designed &amp; built by me through Pixelmoose</p>}
+                {project.description && <p className="project-description">{project.description}</p>}
+                <ul className="project-technologies" aria-label="Technologies">
+                    {project.technologies.split(',').map((technology) => <li key={technology}>{technology.trim()}</li>)}
+                </ul>
+                <div className="project-links">
+                    {project.storyUrl && <a href={project.storyUrl} target="_blank" rel="noopener noreferrer">Read the story <Icon name="arrow-right" /></a>}
+                    {project.url !== project.storyUrl && <a href={project.url} target="_blank" rel="noopener noreferrer">{project.linkLabel ?? 'Visit project'} <Icon name="external-link" /></a>}
                 </div>
+            </div>
+            <ProjectCarousel title={project.title} images={images} />
+        </article>
+    );
+}
 
-                <div ref={gridRef} className={`portfolio-grid reveal-stagger${gridInView ? ' is-visible' : ''}`}>
-                    {data.projects.map((project) => {
-                        const projectImage = `assets/img/portfolio/${project.image}`;
-                        const tech = project.technologies.split(',').map((t) => t.trim());
-
-                        return (
-                            <a
-                                key={project.title}
-                                className="portfolio-card glass-card"
-                                href={project.url}
-                                title={project.title}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                            >
-                                <div className="portfolio-image">
-                                    <img alt={project.title} src={projectImage} />
-                                    <div className="portfolio-overlay">
-                                        <span className="portfolio-overlay-link">
-                                            View Project
-                                            <Icon name="external-link" />
-                                        </span>
-                                    </div>
-                                </div>
-                                <div className="portfolio-body">
-                                    <h4>{project.title}</h4>
-                                    <p>{project.category}</p>
-                                    <div className="tech-pills">
-                                        {tech.map((t) => (
-                                            <span key={t} className="chip">
-                                                {t}
-                                            </span>
-                                        ))}
-                                    </div>
-                                </div>
-                            </a>
-                        );
-                    })}
+export default function Portfolio({ data }: { data: PortfolioData }) {
+    return (
+        <section id="portfolio" aria-labelledby="portfolio-title">
+            <div className="section-container">
+                <div className="section-head">
+                    <span className="section-kicker">03 / Selected Work</span>
+                    <h2 className="section-title" id="portfolio-title">Things I&rsquo;ve <span>built</span></h2>
+                    <p className="portfolio-intro">I run <a href="https://pixelmoose.ca/" target="_blank" rel="noopener noreferrer">Pixelmoose</a> as a solo software studio. These are the websites, applications, and tools I design, build, and support, alongside selected earlier work.</p>
+                </div>
+                <div className="portfolio-projects">
+                    {data.projects.map((project, index) => <Project project={project} number={index + 1} key={project.title} />)}
                 </div>
             </div>
         </section>
     );
-};
-
-export default Portfolio;
+}

@@ -36,8 +36,8 @@ footer {
 }
 
 .footer-social li a:hover {
-    color: var(--accent-teal);
-    border-color: var(--accent-teal);
+    color: var(--accent-olive);
+    border-color: var(--accent-olive);
 }
 
 .footer-social .icon {
@@ -92,4 +92,10 @@ footer {
         width: 44px;
         height: 44px;
     }
+}
+
+.footer-copy {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--text-muted);
 }

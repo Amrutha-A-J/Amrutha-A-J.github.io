@@ -22,7 +22,7 @@ const ProfilePanel: React.FC<ProfilePanelProps> = ({ image, name, occupation, ci
     return (
         <div className="profile-panel">
             <div className="profile-photo">
-                <img src={`assets/img/${image}`} alt={`${name} portrait`} />
+                <img src={`/assets/img/${image}`} alt={`${name} portrait`} />
                 <span className="profile-tag">Open to new opportunities</span>
             </div>
 
