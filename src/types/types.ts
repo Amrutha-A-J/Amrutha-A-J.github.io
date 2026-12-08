@@ -24,6 +24,7 @@ export interface Main {
     resumedownload: string;
     social: Social[];
     funFacts?: string[];
+    principles?: { title: string; text: string }[];
 }
 
 export interface Education {
@@ -39,6 +40,7 @@ export interface Work {
     years: string;
     description: string;
     story?: string;
+    groups?: { title: string; bullets: string[] }[];
     bullets_site_hidden?: boolean;
     bullets?: string[];
 }

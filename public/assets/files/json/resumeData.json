@@ -33,6 +33,20 @@
         "url": "https://github.com/Amrutha-A-J",
         "className": "fa fa-github"
       }
+    ],
+    "principles": [
+      {
+        "title": "Design for the person using it",
+        "text": "Phone and text booking came from casework with low-literacy clients, so it asks about two things and nothing more."
+      },
+      {
+        "title": "Keep costs predictable",
+        "text": "Fixed-cost hosting means a busy month can never turn into a surprise bill for a nonprofit."
+      },
+      {
+        "title": "Build it to outlast me",
+        "text": "Settings are configurable, with helper text and documentation, so staff can run the system without a developer."
+      }
     ]
   },
   "resume": {
@@ -77,7 +91,34 @@
           "Capacitor",
           "Programmable IVR (Twilio)"
         ],
-        "story": "The food bank ran on paper and spreadsheets. I compared the tools on the market, then started building a better way in my own time. It grew into my job, and now I run it full time: one system that clients, volunteers, and staff all use, designed around the people it serves."
+        "story": "The food bank ran on paper and spreadsheets. I compared the tools on the market, then started building a better way in my own time. It grew into my job, and now I run it full time: one system that clients, volunteers, and staff all use, designed around the people it serves.",
+        "groups": [
+          {
+            "title": "Built",
+            "bullets": [
+              "A custom booking and admin platform, proposed to the Executive Director and Board after comparing existing tools.",
+              "Four connected products on one backend: web app, Android and iOS apps, phone and text booking, and the public website.",
+              "Phone and text booking (programmable IVR and SMS) reduced to about two questions, so clients without smartphones can book on their own.",
+              "Capacitor Android and iOS apps with biometric sign-in, published on Google Play and the App Store.",
+              "A closest-food-bank finder and a community resource finder with transit routes, using the 211 Saskatchewan API."
+            ]
+          },
+          {
+            "title": "Improved",
+            "bullets": [
+              "Booking rules, usage limits, and eligibility now live in the system, so staff no longer check by hand.",
+              "About 20-30% fewer reporting errors, about 10% fewer walk-ins, and about 20% higher volunteer engagement.",
+              "Automated newsletters for four audiences, with the website synced from the app so information is entered once."
+            ]
+          },
+          {
+            "title": "Ran",
+            "bullets": [
+              "Fixed-cost AWS Lightsail hosting, configurable settings, helper text, and documentation, so staff can run it without a developer.",
+              "Day-to-day support and training for staff, plus the Microsoft 365 to Google Workspace move for about 15 users."
+            ]
+          }
+        ]
       },
       {
         "company": "Moose Jaw & District Food Bank",

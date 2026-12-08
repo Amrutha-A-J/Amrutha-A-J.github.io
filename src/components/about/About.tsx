@@ -22,7 +22,7 @@ const About: React.FC<AboutProps> = ({ data }) => {
 
     if (!data) return null;
 
-    const { name, image, bio, bio_p, address, email, resumedownload } = data;
+    const { name, image, bio, bio_p, address, email, resumedownload, principles } = data;
     const profilepic = `/assets/img/${image}`;
     const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
 
@@ -67,6 +67,17 @@ const About: React.FC<AboutProps> = ({ data }) => {
                                     {email}
                                 </span>
                             </div>
+
+                            {principles && (
+                                <ul className="about-principles">
+                                    {principles.map((principle) => (
+                                        <li key={principle.title}>
+                                            <h3>{principle.title}</h3>
+                                            <p>{principle.text}</p>
+                                        </li>
+                                    ))}
+                                </ul>
+                            )}
 
                             <div className="about-actions">
                                 <a ref={magneticRef} className="btn btn-primary" href={resumedownload} download>

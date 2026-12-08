@@ -99,3 +99,29 @@
         justify-content: center;
     }
 }
+
+.about-principles {
+    list-style: none;
+    margin: 28px 0 32px;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.about-principles li {
+    padding-left: 16px;
+    border-left: 3px solid var(--accent-olive);
+}
+
+.about-principles h3 {
+    font-size: 16px;
+    margin: 0 0 4px;
+}
+
+.about-principles p {
+    font-size: 14.5px;
+    line-height: 1.65;
+    color: var(--text-secondary);
+    margin: 0;
+}

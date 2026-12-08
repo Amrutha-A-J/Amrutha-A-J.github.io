@@ -26,7 +26,7 @@
     left: 16px;
     bottom: 16px;
     font-family: var(--font-mono);
-    font-size: 11.5px;
+    font-size: 13px;
     color: var(--on-ink);
     background: rgba(12, 14, 11, 0.72);
     backdrop-filter: blur(8px);

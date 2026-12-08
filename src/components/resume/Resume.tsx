@@ -90,12 +90,29 @@ const Resume: React.FC<ResumeProps> = ({ data }) => {
                                     <h4>{job.title}</h4>
                                     <p className="timeline-org">{job.company}</p>
                                     <p className="timeline-desc">{job.story ?? job.description}</p>
-                                    {job.bullets && job.bullets.length > 1 && !job.bullets_site_hidden && (
-                                        <ul className="timeline-bullets">
-                                            {job.bullets.map((bullet) => (
-                                                <li key={bullet}>{bullet}</li>
+                                    {job.groups ? (
+                                        <div className="timeline-groups">
+                                            {job.groups.map((group) => (
+                                                <div key={group.title} className="timeline-group">
+                                                    <h5>{group.title}</h5>
+                                                    <ul className="timeline-bullets">
+                                                        {group.bullets.map((bullet) => (
+                                                            <li key={bullet}>{bullet}</li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
                                             ))}
-                                        </ul>
+                                        </div>
+                                    ) : (
+                                        job.bullets &&
+                                        job.bullets.length > 1 &&
+                                        !job.bullets_site_hidden && (
+                                            <ul className="timeline-bullets">
+                                                {job.bullets.map((bullet) => (
+                                                    <li key={bullet}>{bullet}</li>
+                                                ))}
+                                            </ul>
+                                        )
                                     )}
                                 </div>
                             </div>
