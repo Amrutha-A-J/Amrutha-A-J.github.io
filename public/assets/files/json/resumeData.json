@@ -53,26 +53,6 @@
     ],
     "work": [
       {
-        "company": "Pixelmoose (solo studio)",
-        "title": "Independent Full-Stack Developer",
-        "years": "September 2025 - Present",
-        "description": "Design, build, and support custom websites and web applications for small organizations and nonprofits.",
-        "bullets": [
-          "Built and launched a Next.js, Cloudflare Workers, D1, and R2 platform for a cat rescue at no hosting cost, with adoption and foster applications and a private admin the rescue runs itself.",
-          "Handle design, development, deployment, and ongoing support for each project.",
-          "Write about the projects on the Pixelmoose blog."
-        ],
-        "technologies": [
-          "Next.js",
-          "React",
-          "TypeScript",
-          "Cloudflare Workers",
-          "D1",
-          "R2"
-        ],
-        "story": "Pixelmoose is my independent practice. I take small organizations and nonprofits from a rough idea to a working website or app, then stay on to look after it."
-      },
-      {
         "company": "Moose Jaw & District Food Bank",
         "title": "IT and Digital Services Coordinator",
         "years": "March 2025 - Present",

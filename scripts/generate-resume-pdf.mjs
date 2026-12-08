@@ -44,11 +44,11 @@ function buildHtml(data) {
     const { main, resume } = data;
     const { education, skills, volunteer, certifications } = resume;
     // The downloadable résumé is the neutral baseline that tailored application résumés must not contradict:
-    // no 2016 internship, no solo-studio role (its projects appear under Selected Projects), and the
+    // no 2016 internship, and the
     // food bank roles merged into one entry that matches how applications present them.
     const foodBankRoles = resume.work.filter((job) => job.company.startsWith('Moose Jaw'));
     const work = resume.work
-        .filter((job) => !job.company.startsWith('Cybrilla') && !job.company.startsWith('Pixelmoose'))
+        .filter((job) => !job.company.startsWith('Cybrilla'))
         .filter((job) => !(job.company.startsWith('Moose Jaw') && job !== foodBankRoles[0]))
         .map((job) =>
             job.company.startsWith('Moose Jaw')
@@ -334,6 +334,8 @@ async function main() {
     const raw = await readFile(DATA_PATH, 'utf-8');
     const data = JSON.parse(raw);
     const html = buildHtml(data);
+    // Pixelmoose is deliberately kept off the downloadable résumé (and off LinkedIn and job applications).
+    if (/pixelmoose/i.test(html)) throw new Error('Pixelmoose must not appear in the résumé PDF.');
 
     const browser = await puppeteer.launch({ headless: true });
     try {
