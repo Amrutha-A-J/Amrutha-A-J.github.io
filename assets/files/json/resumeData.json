@@ -88,11 +88,14 @@
         "years": "March 2025 - Present",
         "description": "Lead the design, development, and maintenance of custom web and mobile applications that support client services, volunteer management, and appointment scheduling for a high-demand nonprofit. Automated manual processes, improved operational efficiency, and introduced reporting tools that enable better decision-making.",
         "bullets": [
-          "Architect, develop, deploy, and maintain full-stack web and mobile applications used daily by staff, volunteers, and clients.",
-          "Built an automated IVR appointment booking system, making services accessible for clients without smartphones.",
-          "Reduced administrative workload by automating scheduling workflows and repetitive business processes.",
-          "Provide ongoing technical training and support for staff and volunteers.",
-          "Improved reporting accuracy, database performance, and operational efficiency through process optimization."
+          "Compared existing tools, proposed building a custom platform to the executive director and board, and delivered it as four connected products on one backend: web app, Android and iOS apps, phone and text booking, and the public website.",
+          "Enforced booking rules, usage limits, and eligibility in the system itself, so every channel follows the same policy and staff no longer check by hand.",
+          "Built phone and text appointment booking (programmable IVR and SMS) reduced to about two questions, so clients without smartphones can book, cancel, or reschedule on their own.",
+          "Shipped Capacitor-based Android and iOS apps with biometric sign-in; the Android app is published on Google Play.",
+          "Added reporting dashboards and trend comparisons for leadership and funders, with about 20-30% fewer reporting errors, about 10% fewer walk-ins, and about 20% higher volunteer engagement.",
+          "Automated newsletters for four audiences and transactional email, and synced the website from the app so information is entered once.",
+          "Built a closest-food-bank finder and a community resource finder with transit route planning using the 211 Saskatchewan API.",
+          "Chose fixed-cost AWS Lightsail hosting, made settings configurable in-app with helper text and documentation, and led the Microsoft 365 to Google Workspace migration for about 15 users."
         ],
         "technologies": [
           "React",
@@ -204,6 +207,21 @@
         "category": "Framework"
       },
       {
+        "name": "Angular",
+        "level": "6",
+        "category": "Framework"
+      },
+      {
+        "name": "NestJS",
+        "level": "6",
+        "category": "Framework"
+      },
+      {
+        "name": "Mantine",
+        "level": "6",
+        "category": "Library"
+      },
+      {
         "name": "Java Spring",
         "level": "5",
         "category": "Framework"
@@ -212,6 +230,16 @@
         "name": "MongoDB",
         "level": "5",
         "category": "Database"
+      },
+      {
+        "name": "Kafka",
+        "level": "5",
+        "category": "Tool"
+      },
+      {
+        "name": "Brevo",
+        "level": "5",
+        "category": "Tool"
       },
       {
         "name": "Vue",
