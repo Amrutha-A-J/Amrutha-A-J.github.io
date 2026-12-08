@@ -39,7 +39,7 @@ function ProjectCarousel({ title, images }: { title: string; images: ProjectImag
             >
                 {images.map((image, index) => (
                     <div className="project-slide" key={image.src} role="group" aria-roledescription="slide" aria-label={`${index + 1} of ${images.length}`}>
-                        <img src={image.src} alt={image.alt} width={1200} height={800} loading="lazy" decoding="async" />
+                        <img src={image.src} alt={image.alt} width={1200} height={800} loading={index <= active + 2 ? 'eager' : 'lazy'} decoding="async" />
                     </div>
                 ))}
             </div>
