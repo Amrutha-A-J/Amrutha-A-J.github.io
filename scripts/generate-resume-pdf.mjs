@@ -43,11 +43,22 @@ const monthDiff = (from, to) => (to.getMonth() - from.getMonth() + 12 * (to.getF
 function buildHtml(data) {
     const { main, resume } = data;
     const { education, skills, volunteer, certifications } = resume;
-    // Cybrilla (2016 internship) is left off the downloadable résumé.
-    const work = resume.work.filter((job) => !job.company.startsWith('Cybrilla'));
-
+    // The downloadable résumé is the neutral baseline that tailored application résumés must not contradict:
+    // no 2016 internship, no solo-studio role (its projects appear under Selected Projects), and the
+    // food bank roles merged into one entry that matches how applications present them.
+    const foodBankRoles = resume.work.filter((job) => job.company.startsWith('Moose Jaw'));
+    const work = resume.work
+        .filter((job) => !job.company.startsWith('Cybrilla') && !job.company.startsWith('Pixelmoose'))
+        .filter((job) => !(job.company.startsWith('Moose Jaw') && job !== foodBankRoles[0]))
+        .map((job) =>
+            job.company.startsWith('Moose Jaw')
+                ? { ...job, years: 'January 2025 - Present', company: 'Moose Jaw & District Food Bank (Technical Administrative Assistant, January - February 2025)' }
+                : job
+        );
     const experience = Math.floor(monthDiff(new Date(2018, 2), new Date()));
-    const summary = escapeHtml(main.description.replace('{{EXPERIENCE}}', `${experience}+`));
+    const summary = escapeHtml(
+        `IT professional with ${experience}+ years in the information systems industry, combining software development, business systems, and process improvement. Took a food bank from paper-based processes to a fully digital operation, after five years delivering enterprise web and mobile applications at QBurst Technologies.`
+    );
 
     const stateAbbr = STATE_ABBR[main.address.state] || main.address.state;
     const addressLine = `${escapeHtml(main.address.city)}, ${escapeHtml(stateAbbr)}`;
