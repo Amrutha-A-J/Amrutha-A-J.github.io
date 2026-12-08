@@ -1,10 +1,10 @@
 {
   "main": {
-    "name": "Amy Laxman",
+    "name": "Amrutha Laxman",
     "occupation": "Full-Stack Software Developer",
     "description": "I'm a full-stack software developer with {{EXPERIENCE}} years of experience building modern, scalable web applications. I enjoy creating clean, maintainable solutions that deliver great user experiences across the frontend, backend, and database layers.",
     "image": "profilepic.jpg",
-    "bio": "Hi, I'm Amy Laxman (Amy is short for Amrutha), a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also run Pixelmoose, my solo software studio, where I design, build, and support custom websites and applications for small businesses and nonprofits.",
+    "bio": "Hi, I'm Amrutha Laxman, though I go by Amy. I'm a full-stack developer based in Moose Jaw, Saskatchewan. Over the past {{EXPERIENCE}} years, I've built web applications using React, TypeScript, Java, Python, PostgreSQL, and modern cloud technologies. I enjoy solving real-world problems, learning new technologies, and creating software that makes people's lives easier. I also run Pixelmoose, my solo software studio, where I design, build, and support custom websites and applications for small businesses and nonprofits.",
     "bio_p": "Outside of software development, I spend most of my time with my husband and our five rescue cats. I enjoy creating JavaScript and CSS experiments, crafting polished user interfaces, and volunteering with animal rescue organizations by fostering cats until they find their forever homes.",
     "contactmessage": "Whether you have a project, a career opportunity, or simply want to connect, I'd love to hear from you.",
     "email": "amrutha.laxman93@gmail.com",
@@ -14,7 +14,7 @@
       "state": "Saskatchewan"
     },
     "website": "https://amruthaaj.com",
-    "resumedownload": "/assets/files/pdf/Amy_Laxman_Resume.pdf",
+    "resumedownload": "/assets/files/pdf/Amrutha_Laxman_Resume.pdf",
     "funFacts": [
       "I write software professionally and rescue cats in my free time.",
       "Originally from Thrissur, Kerala—now happily navigating Saskatchewan winters.",
