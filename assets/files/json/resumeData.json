@@ -57,7 +57,7 @@
       {
         "school": "Government Engineering College, Palakkad (Calicut University)",
         "degree": "Bachelor of Technology in Computer Science and Engineering",
-        "graduated": "2017",
+        "graduated": "2019",
         "description": "Built a strong foundation in computer science through algorithms, data structures, software engineering, and web technologies. During this time, I developed personal and freelance websites that helped launch my professional software development career."
       }
     ],
@@ -84,8 +84,8 @@
       },
       {
         "company": "Moose Jaw & District Food Bank",
-        "title": "Technical and Client Resource Coordinator",
-        "years": "January 2025 - Present",
+        "title": "IT and Digital Services Coordinator",
+        "years": "March 2025 - Present",
         "description": "Lead the design, development, and maintenance of custom web and mobile applications that support client services, volunteer management, and appointment scheduling for a high-demand nonprofit. Automated manual processes, improved operational efficiency, and introduced reporting tools that enable better decision-making.",
         "bullets": [
           "Architect, develop, deploy, and maintain full-stack web and mobile applications used daily by staff, volunteers, and clients.",
@@ -106,6 +106,15 @@
         ]
       },
       {
+        "company": "Moose Jaw & District Food Bank",
+        "title": "Technical Administrative Assistant",
+        "years": "January 2025 - February 2025",
+        "description": "Began at the food bank supporting technical and administrative work before moving into the coordinator role.",
+        "bullets": [
+          "Began at the food bank supporting technical and administrative work before moving into the coordinator role."
+        ]
+      },
+      {
         "company": "PetValu Moose Jaw",
         "title": "Store Associate",
         "years": "August 2023 - August 2024",
@@ -117,7 +126,7 @@
       },
       {
         "company": "QBurst Technologies",
-        "title": "Full-Stack Developer",
+        "title": "Senior Software Developer",
         "years": "March 2018 - July 2023",
         "description": "Designed and delivered enterprise-scale web applications across the full technology stack using React, Java, Python, Node.js, and PostgreSQL. Collaborated with cross-functional teams to build reliable, high-performance software for global clients.",
         "bullets": [
