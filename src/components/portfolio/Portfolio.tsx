@@ -57,6 +57,48 @@ function ProjectCarousel({ title, images }: { title: string; images: ProjectImag
     );
 }
 
+function ProjectPreview({ title, images }: { title: string; images: ProjectImage[] }) {
+    const dialogRef = useRef<HTMLDialogElement>(null);
+    const [open, setOpen] = useState(false);
+    const cover = images[0];
+    const extra = images.length - 1;
+
+    const openGallery = () => {
+        setOpen(true);
+        dialogRef.current?.showModal();
+    };
+
+    return (
+        <div className="project-preview">
+            <figure className="project-cover">
+                <img src={cover.src} alt={cover.alt} width={1200} height={800} loading="lazy" decoding="async" />
+            </figure>
+            {extra > 0 && (
+                <button type="button" className="project-gallery-open" onClick={openGallery}>
+                    View all {images.length} screenshots <Icon name="arrow-right" />
+                </button>
+            )}
+            <dialog
+                ref={dialogRef}
+                className="project-dialog"
+                aria-label={`${title} screenshots`}
+                onClose={() => setOpen(false)}
+                onClick={(event) => {
+                    if (event.target === dialogRef.current) dialogRef.current?.close();
+                }}
+            >
+                <div className="project-dialog-head">
+                    <h3>{title}</h3>
+                    <button type="button" className="project-dialog-close" onClick={() => dialogRef.current?.close()} aria-label="Close gallery">
+                        <Icon name="close" />
+                    </button>
+                </div>
+                {open && <ProjectCarousel title={title} images={images} />}
+            </dialog>
+        </div>
+    );
+}
+
 function Project({ project, number }: { project: PortfolioProject; number: number }) {
     const image = project.image.startsWith('/') ? project.image : `/assets/img/portfolio/${project.image}`;
     const images = project.images ?? [{ src: image, alt: project.title }];
@@ -77,7 +119,7 @@ function Project({ project, number }: { project: PortfolioProject; number: numbe
                     {project.url !== project.storyUrl && <a href={project.url} target="_blank" rel="noopener noreferrer">{project.linkLabel ?? 'Visit project'} <Icon name="external-link" /></a>}
                 </div>
             </div>
-            <ProjectCarousel title={project.title} images={images} />
+            <ProjectPreview title={project.title} images={images} />
         </article>
     );
 }

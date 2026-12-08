@@ -36,10 +36,25 @@
     .project-carousel-controls { margin-left: auto; }
 }
 
-/* Project screenshots drift slightly slower than the page, a gentle parallax. */
+/* One calm cover image per project; the full gallery opens in a dialog. */
+.project-preview { min-width: 0; }
+.project-cover { margin: 0; border: 1px solid var(--border-strong); border-radius: 8px; overflow: hidden; background: var(--bg-elevated); aspect-ratio: 3 / 2; }
+.project-cover img { display: block; width: 100%; height: 100%; object-fit: contain; }
+.project-gallery-open { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; padding: 10px 0; border: 0; border-bottom: 1px solid var(--accent-olive); background: none; color: var(--text-primary); font: inherit; font-size: 14px; font-weight: 600; cursor: pointer; }
+.project-gallery-open:hover { color: var(--accent-olive); }
+.project-gallery-open .icon { width: 15px; height: 15px; }
+.project-dialog { width: min(1100px, 92vw); max-height: 92vh; padding: 24px; border: 1px solid var(--border-strong); border-radius: 12px; background: var(--bg-elevated); color: var(--text-primary); overflow: auto; }
+.project-dialog::backdrop { background: rgba(0, 0, 0, 0.72); backdrop-filter: blur(4px); }
+.project-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+.project-dialog-head h3 { font-size: 20px; margin: 0; }
+.project-dialog-close { width: 44px; height: 44px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--border-strong); border-radius: 50%; background: transparent; color: var(--text-primary); cursor: pointer; }
+.project-dialog-close:hover { background: var(--accent-olive-soft); border-color: var(--accent-olive); }
+.project-dialog-close .icon { width: 17px; height: 17px; }
+
+/* Cover images drift slightly slower than the page, a gentle parallax. */
 @media (prefers-reduced-motion: no-preference) and (min-width: 900px) {
     @supports (animation-timeline: view()) {
-        .project-carousel {
+        .project-preview {
             animation: project-float linear both;
             animation-timeline: view();
         }
