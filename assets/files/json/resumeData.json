@@ -129,7 +129,8 @@
           "Began at the food bank supporting technical and administrative work before moving into the coordinator role."
         ],
         "story": "Where it started. I joined to support technical and administrative work, and the tech side quickly grew into a role of its own.",
-        "bullets_site_hidden": true
+        "bullets_site_hidden": true,
+        "compact": true
       },
       {
         "company": "Evolution Media Inc.",
@@ -140,7 +141,8 @@
         "bullets": [
           "Assisted the lead developer with development and maintenance of an in-house PHP-based product."
         ],
-        "bullets_site_hidden": true
+        "bullets_site_hidden": true,
+        "compact": true
       },
       {
         "company": "PetValu Moose Jaw",
@@ -152,7 +154,8 @@
           "Built strong customer relationships through friendly communication and exceptional service."
         ],
         "story": "I helped pet owners find the right products for their animals and got to know our regulars by name.",
-        "bullets_site_hidden": true
+        "bullets_site_hidden": true,
+        "compact": true
       },
       {
         "company": "QBurst Technologies",
@@ -177,7 +180,8 @@
           "Learned modern frontend development practices while contributing to production projects."
         ],
         "story": "My first role: turning design wireframes into responsive, production-ready pages for a mutual fund recommendation tool.",
-        "bullets_site_hidden": true
+        "bullets_site_hidden": true,
+        "compact": true
       }
     ],
     "skills": [
