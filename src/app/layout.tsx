@@ -1,11 +1,10 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
-import { DM_Mono, DM_Sans, DM_Serif_Display } from 'next/font/google';
+import { DM_Mono, DM_Sans } from 'next/font/google';
 import { siteDescription, siteTitle, siteUrl } from '../lib/site';
 import '../index.css';
 import '../App.css';
 
-const display = DM_Serif_Display({ subsets: ['latin'], weight: '400', style: ['normal', 'italic'], display: 'swap', variable: '--font-dm-serif' });
 const body = DM_Sans({ subsets: ['latin'], display: 'swap', variable: '--font-dm-sans' });
 const mono = DM_Mono({ subsets: ['latin'], weight: ['400', '500'], display: 'swap', variable: '--font-dm-mono' });
 
@@ -41,7 +40,7 @@ const themeScript = `(function(){try{var s=localStorage.getItem('theme');var t=s
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
-        <html lang="en-CA" suppressHydrationWarning className={`${display.variable} ${body.variable} ${mono.variable}`}>
+        <html lang="en-CA" suppressHydrationWarning className={`${body.variable} ${mono.variable}`}>
             <head>
                 <script dangerouslySetInnerHTML={{ __html: themeScript }} />
                 <noscript><style>{`.reveal, .reveal-stagger > * { opacity: 1 !important; transform: none !important; }`}</style></noscript>

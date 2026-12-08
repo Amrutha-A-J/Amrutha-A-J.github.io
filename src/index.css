@@ -17,7 +17,7 @@
   --track-bg: rgba(250, 240, 210, 0.09);
   --ink: #f7f1e3;
   --on-ink: #14140f;
-  --font-display: var(--font-dm-serif), Georgia, serif;
+  --font-display: var(--font-dm-sans), system-ui, sans-serif;
   --font-body: var(--font-dm-sans), system-ui, sans-serif;
   --font-mono: var(--font-dm-mono), ui-monospace, monospace;
   --radius-lg: 24px;
@@ -106,7 +106,7 @@ body {
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-display);
-  font-weight: 400;
+  font-weight: 700;
   margin: 0;
   color: var(--text-primary);
   letter-spacing: -0.01em;
