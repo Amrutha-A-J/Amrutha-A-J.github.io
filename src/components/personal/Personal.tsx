@@ -64,7 +64,7 @@ const Personal: React.FC<PersonalProps> = ({ data }) => {
                         <p>
                             I grew up in Thrissur, Kerala, and now call Moose Jaw home with my husband and our five
                             rescue cats. My cats flew three flights and crossed many countries to come to Canada
-                            with me, which says a lot about how far I&rsquo;ll go for them. Away from the keyboard
+                            with me, and they&rsquo;ve settled in well. Away from the keyboard
                             I&rsquo;m usually working out, tending the garden, meal prepping for the week, or lost in
                             the world of Red Dead Redemption 2. Whether it&rsquo;s a foster cat, a garden, or an app,
                             I like helping things grow.
